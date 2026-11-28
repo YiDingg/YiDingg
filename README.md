@@ -37,11 +37,11 @@ My Technology Stack:
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C588%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C591%20hrs%2043%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-39%20hrs%2054%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1463-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1528-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.88%20million%20lines%20of%20code-blue?style=flat)
 
@@ -70,15 +70,15 @@ Sunday                   345 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 6 hrs 35 mins       ████████████████████░░░░░   81.47 % 
-INI                      36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
-Bash                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
-MATLAB                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
-Objective-C              10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+Markdown                 5 hrs 2 mins        ███████████████░░░░░░░░░░   61.54 % 
+MATLAB                   1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
+Text                     45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.34 % 
+INI                      36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.36 % 
+Bash                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 % 
 
 🐱‍💻 Projects: 
-GH.YiDingg               7 hrs 50 mins       ████████████████████████░   96.94 % 
-Unknown Project          14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
+GH.YiDingg               7 hrs 57 mins       ████████████████████████░   96.99 % 
+Unknown Project          14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -104,7 +104,7 @@ Verilog                  1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/YiDingg/YiDingg/main/assets/bar_graph.png)
 
 
- Last Updated on 2026.11.28 01:32 UTC
+ Last Updated on 2026.11.28 23:49 UTC
 <!--END_SECTION:waka-->
 
 
