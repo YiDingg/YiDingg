@@ -46,7 +46,7 @@ $$
 
 ## 2. 第一轮: 文献架构在 0.9 V 下的存活率
 
-这一轮一共筛了 11 个结构。7 个来自近几年的论文 (Park、Ballo、Lin、Jung、Gagliardi、TVLSI、Casañas)，4 个是手里已有的 A/E/D'/F。线敏低于 50 %/V 视为可行，这是 0.9 V 电源下对静态电流源的最低要求。
+这一轮一共筛了 11 个结构。7 个来自近几年的论文 (Park [3]、Ballo [4]、Jung [5]、Gagliardi [6]、TVLSI [7]、Casañas [8]、Lin [9])，4 个是手里已有的 A/E/D'/F。线敏低于 50 %/V 视为可行，这是 0.9 V 电源下对静态电流源的最低要求。
 
 <div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2026-12-02-07-12-23_t28-current-reference_t28_all_arch_compare.png"/></div>
 
@@ -58,13 +58,13 @@ $$
 
 | 架构 | 类型 | $I_{ref}$ (µA) | 线敏 (%/V) | TC (ppm/°C) | 面积 (µm²) | 功耗 (µW) | 判定 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Park 2024 | sub-ranging | 1.047 | 1.451 | −97.0 | 4,923 | 6.41 | 通过，TC 冠军 |
-| Ballo 2022 | $\Delta V_{GS}/R$, 28 nm | 1.013 | 0.165 | 1,912.5 | 5,357 | n/a | 通过，面积/线敏备选 |
-| Lin 2024 | SDMT/cascode | n/a | n/a | n/a | n/a | n/a | 全文闭源 |
-| Jung 2025 | DIBL | 0.743 | 714.9 | 10,630 | 53.5 | 3.14 | 失败 |
-| Gagliardi 2025 | geometry $V_{TH}$ | 0.816 | 403.5 | 18,140 | 297.9 | 1.65 | 失败 |
-| TVLSI 2025 | beta-multiplier | 0.996 | 1395.4 | 15,176.6 | 5.4* | 2.80 | 失败 (近似) |
-| Casañas 2025 | self-cascode | 0.999 | 1310.2 | 14,398.8 | 5.3* | 2.98 | 失败 (近似) |
+| Park 2024 [3] | sub-ranging | 1.047 | 1.451 | −97.0 | 4,923 | 6.41 | 通过，TC 冠军 |
+| Ballo 2022 [4] | $\Delta V_{GS}/R$, 28 nm | 1.013 | 0.165 | 1,912.5 | 5,357 | n/a | 通过，面积/线敏备选 |
+| Lin 2024 [9] | SDMT/cascode | n/a | n/a | n/a | n/a | n/a | 全文闭源 |
+| Jung 2025 [5] | DIBL | 0.743 | 714.9 | 10,630 | 53.5 | 3.14 | 失败 |
+| Gagliardi 2025 [6] | geometry $V_{TH}$ | 0.816 | 403.5 | 18,140 | 297.9 | 1.65 | 失败 |
+| TVLSI 2025 [7] | beta-multiplier | 0.996 | 1395.4 | 15,176.6 | 5.4* | 2.80 | 失败 (近似) |
+| Casañas 2025 [8] | self-cascode | 0.999 | 1310.2 | 14,398.8 | 5.3* | 2.98 | 失败 (近似) |
 
 注: 面积按公式估算。* TVLSI/Casañas 为 core-only 公式，原文版图分别为 6,900/32,000 µm²；Park 原文 0.08 mm² 含 RDAC/数字/PAD；Ballo 原文版图约 5,000 µm²。
 
@@ -198,15 +198,15 @@ F 是这一轮的最大赢家。robust 的 19.57 %/V、923 ppm/°C、3.96 %、44
 
 ## Reference
 
-[1] Y. Ding, "T28 电流基准架构综合对比," v2.0, internal report, Dec. 2026.
-[2] Y. Ding, "T28 A/E/F 三架构优化," v1.0, internal report, Dec. 2026.
-[3] Park et al., IEEE Journal of Solid-State Circuits, vol. 59, no. 12, pp. 4057–4067, 2024.
-[4] Ballo et al., IEEE Access, 2022.
-[5] Jung et al., Sensors, vol. 25, no. 21, art. 6794, 2025.
-[6] Gagliardi et al., Electronics, vol. 14, no. 13, art. 2698, 2025.
-[7] IEEE Transactions on Very Large Scale Integration (VLSI) Systems, vol. 33, no. 7, pp. 2024–2028, 2025.
-[8] Casañas et al., Microelectronics Journal, vol. 166, art. 106894, 2025.
-[9] Lin et al., IEEE Solid-State Circuits Letters, 2024.
-[10] B. Razavi, *Design of Analog CMOS Integrated Circuits*, 2nd ed., McGraw-Hill, 2017, ch. 12.
+[1] Y. Ding, “T28 电流基准架构综合对比,” ver. 2.0, Internal Report, Dec. 2026.
+[2] Y. Ding, “T28 A/E/F 三架构优化,” ver. 1.0, Internal Report, Dec. 2026.
+[3] P. Park, J. Lee, and S. H. Cho, “A PVT-Insensitive Sub-Ranging Current Reference Achieving 11.4-ppm/°C From −20 °C to 125 °C,” *IEEE Journal of Solid-State Circuits*, vol. 59, no. 12, pp. 4057–4067, Dec. 2024, doi: 10.1109/JSSC.2024.3450950.
+[4] A. Ballo, A. D. Grasso, and M. Privitera, “A 6.3-ppm/°C, 100-nA Current Reference With Active Trimming in 28-nm Bulk CMOS Technology,” *IEEE Access*, vol. 10, pp. 108342–108353, 2022, doi: 10.1109/ACCESS.2022.3213828.
+[5] M. Jung and Y. Ji, “A CMOS Voltage Reference with PTAT Current Using DIBL Compensation for Low Line Sensitivity,” *Sensors*, vol. 25, no. 21, Art. no. 6794, 2025, doi: 10.3390/s25216794.
+[6] F. Gagliardi, A. Ria, M. Piotto, and P. Bruschi, “A CMOS Current Reference with Novel Temperature Compensation Based on Geometry-Dependent Threshold Voltage Effects,” *Electronics*, vol. 14, no. 13, Art. no. 2698, 2025, doi: 10.3390/electronics14132698.
+[7] J. Liu, Y. Huang, W. Ge, W. Mo, Y. Wang, F. Yan, K. Sun, B. Xiong, Z. Li, and J. Guan, “A 3.7-nW 248-ppm/°C Subthreshold Self-Biased CMOS Current Reference,” *IEEE Transactions on Very Large Scale Integration (VLSI) Systems*, vol. 33, no. 7, pp. 2024–2028, Jul. 2025, doi: 10.1109/TVLSI.2025.3546730.
+[8] C. Casañas, A. Alvandpour, A. Saberkari, A. F. Ponchet, R. Moreno, O. Saotome, I. Söderquist, and L. Compassi-Severo, “An 1-μA, 25 ppm/°C, PVT Resilient Resistor-Less CMOS Current Reference,” *Microelectronics Journal*, vol. 166, Art. no. 106894, Dec. 2025, doi: 10.1016/j.mejo.2025.106894.
+[9] I.-F. Lin, Y.-C. Tsai, H.-L. Lin, and Y.-T. Liao, “An 18-nW CMOS Current and Voltage Reference Circuit With Low Line Sensitivity and Wide Temperature Range,” *IEEE Solid-State Circuits Letters*, vol. 7, pp. 179–182, 2024, doi: 10.1109/LSSC.2024.3407583.
+[10] B. Razavi, *Design of Analog CMOS Integrated Circuits*, 2nd ed. New York, NY, USA: McGraw-Hill, 2017, ch. 12.
 
 早前那篇 [Reference Current Generation Methods](<Reference Current Generation Methods.md>) 里整理了 beta-multiplier 的平方律推导和电源灵敏度表达式，本文的 A 架构就是那套结构的 T28 尺寸优化版，两篇可以对照着看。
