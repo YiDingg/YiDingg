@@ -1,4 +1,4 @@
-# Current Reference Architectures in TSMC 28 nm - From Literature Screening to an Optimized A/E/F Family
+# Self-Biased Current Sources/Generators in TSMC 28 nm - From Literature Screening to an Optimized A/E/F Family
 
 > [!Note|style:callout|label:Infor]
 > Initially published by YiDingg (assistanted by AI agent) at 07:10 on 2026-12-02 in Beijing.
@@ -8,7 +8,9 @@
 
 ## Introduction
 
-0.9 V、10 µA 的电流基准在 28 nm 上并不稀奇，难的是在几十一百平方微米里同时把电源线敏、温度系数和失配压住。过去一年里，我把能找到的电流基准架构在 TSMC 28 nm 上逐个复现了一遍，也把自己手里的三个拓扑 (A: beta-multiplier, E: $\Delta V_{TH}/R$, F: Nagata) 重新做了尺寸优化。这两件事本来是两份独立报告，但它们回答的其实是同一个问题: 在 0.9 V 和 100 µm² 这两个约束下，到底哪种电流基准值得留下。
+0.9 V、10 µA 的自偏置电流源在 28 nm 上并不稀奇，难的是在几十一百平方微米里同时把电源线敏、温度系数和失配压住。过去一年里，我把能找到的电流源架构在 TSMC 28 nm 上逐个复现了一遍，也把自己手里的三个拓扑 (A: beta-multiplier, E: $\Delta V_{TH}/R$, F: Nagata) 重新做了尺寸优化。这两件事本来是两份独立报告，但它们回答的其实是同一个问题: 在 0.9 V 和 100 µm² 这两个约束下，到底哪种电流源值得留下。
+
+文中把 A/E/F 这类由自身环路定电流、不含独立 BGR 或运放基准的结构称为自偏置电流源；D'/Ballo/Park 这类更复杂、通常带独立偏置或 trim 的结构仍按 current reference 称呼，只在对比里出现。
 
 先说结论。把 11 个架构放到同一套 T28 口径下，只有 D'、Ballo 2022 和 Park 2024 的线敏低于 50 %/V；A/E/F 原版的线敏在 153–198 %/V，失配 $\sigma$ 在 29–37 %，按这个口径全部不合格。经过每个架构 100 次评估、统一阈值类型、面积放宽到 100 µm² 之后，A/E/F 的线敏降到 14–52 %/V，失配 $\sigma$ 降到 2–14 %。其中 F 的稳健解做到 19.57 %/V、TC 923 ppm/°C、44.3 µm²、$\sigma$ 3.96 %，是 100 µm² 这一档里最均衡的一个。它离 D'/Ballo/Park 的 0.06–1.5 %/V 仍差 10–900 倍，但面积小 50–780 倍。两条路线服务的是不同的面积预算，放在一张表里看会比单独看任何一份报告都清楚。
 
@@ -46,11 +48,11 @@ $$
 
 ## 2. 第一轮: 文献架构在 0.9 V 下的存活率
 
-这一轮一共筛了 11 个结构。7 个来自近几年的论文 (Park、Ballo、Lin、Jung、Gagliardi、TVLSI、Casañas)，4 个是手里已有的 A/E/D'/F。线敏低于 50 %/V 视为可行，这是 0.9 V 电源下对静态基准的最低要求。
+这一轮一共筛了 11 个结构。7 个来自近几年的论文 (Park、Ballo、Lin、Jung、Gagliardi、TVLSI、Casañas)，4 个是手里已有的 A/E/D'/F。线敏低于 50 %/V 视为可行，这是 0.9 V 电源下对静态电流源的最低要求。
 
 <div class="center"><img src="assets/t28_current_reference/t28_all_arch_compare.png"/></div>
 
-> 图 1. T28 电流基准架构综合对比。(a) 线敏 vs TC，A/E/D'/F 取全 PVT 最差角点，网上架构取 TT 值，绿色区域为线敏低于 50 %/V；(b) core 面积 (公式估算，对数坐标)，D' 2 pF 为待验证估算。A/E/D'/F 为全 PVT + MC，网上架构为 quick + TC；TVLSI/Casañas 为近似重建。
+> 图 1. T28 电流源架构综合对比。(a) 线敏 vs TC，A/E/D'/F 取全 PVT 最差角点，网上架构取 TT 值，绿色区域为线敏低于 50 %/V；(b) core 面积 (公式估算，对数坐标)，D' 2 pF 为待验证估算。A/E/D'/F 为全 PVT + MC，网上架构为 quick + TC；TVLSI/Casañas 为近似重建。
 
 7 个网上架构的 quick + TC 结果列在表 1。Park 2024 的 TC 最好，−97 ppm/°C，但线敏 1.451 %/V，而且论文原设计约 1.8 V，0.9 V 下 −40 °C 的余量很紧。Ballo 2022 是 28 nm 原生设计，0.165 %/V、5,357 µm²，TC 1,912 ppm/°C 是无 trim 的结果，原文加 6-bit trim 后能到 6.3 ppm/°C。Lin 2024 的全文拿不到，没有原理图和尺寸，无法验证。Jung、Gagliardi、TVLSI、Casañas 的线敏都在 400 %/V 以上，其中 TVLSI 和 Casañas 是全文被拦后按摘要重建的近似版，数字只能说明"标称 1 µA 可以实现"。
 
@@ -79,7 +81,7 @@ A/E/D'/F 做的是全 PVT + MC，结果在表 2。D' 的线敏 0.058 %/V 是全�
 | D' | $V_{GS}/R$ CTAT | 0.988 | 0.038 / 0.058 | −3695 / −3999 | 23.7 % | 1.20 % | 25,250 | 2.62 | 通过，线敏冠军 |
 | F | Nagata | 10.106 | 156.0 / 156.0 | +4323 / +4323 | 49.7 % | 29.25 % | ~50 | 18.19 | 失败 |
 
-11 个结构里只有 3 个通过，这个结果本身说明 0.9 V 下的电流基准不好做。D' 用大面积换线敏，Ballo 用 28 nm 原生设计和 trim 换 TC，Park 用更高电源换 TC；三个通过者各自付了不同的账。A/E/F 的 40–50 µm² 则是另一种账: 10 µA 下器件很小，失配自然大，线敏也没有被拓扑压住。
+11 个结构里只有 3 个通过，这个结果本身说明 0.9 V 下的电流源不好做。D' 用大面积换线敏，Ballo 用 28 nm 原生设计和 trim 换 TC，Park 用更高电源换 TC；三个通过者各自付了不同的账。A/E/F 的 40–50 µm² 则是另一种账: 10 µA 下器件很小，失配自然大，线敏也没有被拓扑压住。
 
 ## 3. A/E/F 原版为什么失败
 
@@ -198,15 +200,15 @@ F 是这一轮的最大赢家。robust 的 19.57 %/V、923 ppm/°C、3.96 %、44
 
 ## Reference
 
-1. Y. Ding, "T28 电流基准架构综合对比," v2.0, internal report, Dec. 2026.
-2. Y. Ding, "T28 A/E/F 三架构优化," v1.0, internal report, Dec. 2026.
-3. Park et al., IEEE Journal of Solid-State Circuits, vol. 59, no. 12, pp. 4057–4067, 2024.
-4. Ballo et al., IEEE Access, 2022.
-5. Jung et al., Sensors, vol. 25, no. 21, art. 6794, 2025.
-6. Gagliardi et al., Electronics, vol. 14, no. 13, art. 2698, 2025.
-7. IEEE Transactions on Very Large Scale Integration (VLSI) Systems, vol. 33, no. 7, pp. 2024–2028, 2025.
-8. Casañas et al., Microelectronics Journal, vol. 166, art. 106894, 2025.
-9. Lin et al., IEEE Solid-State Circuits Letters, 2024.
-10. B. Razavi, *Design of Analog CMOS Integrated Circuits*, 2nd ed., McGraw-Hill, 2017, ch. 12.
+[1] Y. Ding, "T28 电流基准架构综合对比," v2.0, internal report, Dec. 2026.
+[2] Y. Ding, "T28 A/E/F 三架构优化," v1.0, internal report, Dec. 2026.
+[3] Park et al., IEEE Journal of Solid-State Circuits, vol. 59, no. 12, pp. 4057–4067, 2024.
+[4] Ballo et al., IEEE Access, 2022.
+[5] Jung et al., Sensors, vol. 25, no. 21, art. 6794, 2025.
+[6] Gagliardi et al., Electronics, vol. 14, no. 13, art. 2698, 2025.
+[7] IEEE Transactions on Very Large Scale Integration (VLSI) Systems, vol. 33, no. 7, pp. 2024–2028, 2025.
+[8] Casañas et al., Microelectronics Journal, vol. 166, art. 106894, 2025.
+[9] Lin et al., IEEE Solid-State Circuits Letters, 2024.
+[10] B. Razavi, *Design of Analog CMOS Integrated Circuits*, 2nd ed., McGraw-Hill, 2017, ch. 12.
 
 早前那篇 [Reference Current Generation Methods](<Reference Current Generation Methods.md>) 里整理了 beta-multiplier 的平方律推导和电源灵敏度表达式，本文的 A 架构就是那套结构的 T28 尺寸优化版，两篇可以对照着看。
