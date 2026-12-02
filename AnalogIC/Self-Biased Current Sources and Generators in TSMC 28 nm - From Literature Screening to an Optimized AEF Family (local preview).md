@@ -58,6 +58,7 @@ $$
 
 表 1. 网上架构的 quick + TC 结果 (1 µA 目标)
 
+<div class='center'>
 | 架构 | 类型 | $I_{ref}$ (µA) | 线敏 (%/V) | TC (ppm/°C) | 面积 (µm²) | 功耗 (µW) | 判定 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Park 2024 [3] | sub-ranging | 1.047 | 1.451 | −97.0 | 4,923 | 6.41 | 通过，TC 冠军 |
@@ -67,6 +68,7 @@ $$
 | Gagliardi 2025 [6] | geometry $V_{TH}$ | 0.816 | 403.5 | 18,140 | 297.9 | 1.65 | 失败 |
 | TVLSI 2025 [7] | beta-multiplier | 0.996 | 1395.4 | 15,176.6 | 5.4* | 2.80 | 失败 (近似) |
 | Casañas 2025 [8] | self-cascode | 0.999 | 1310.2 | 14,398.8 | 5.3* | 2.98 | 失败 (近似) |
+</div>
 
 注: 面积按公式估算。* TVLSI/Casañas 为 core-only 公式，原文版图分别为 6,900/32,000 µm²；Park 原文 0.08 mm² 含 RDAC/数字/PAD；Ballo 原文版图约 5,000 µm²。
 
@@ -74,12 +76,14 @@ A/E/D'/F 做的是全 PVT + MC，结果在表 2。D' 的线敏 0.058 %/V 是全�
 
 表 2. A/E/D'/F 的全 PVT + MC 200 结果
 
+<div class='center'>
 | 架构 | 类型 | $I_{ref}$ (µA) | 线敏 TT/worst (%/V) | TC TT/worst (ppm/°C) | 27 °C spread | MC $\sigma$ | 面积 (µm²) | 功耗 (µW) | 判定 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | beta-multiplier | 9.883 | 152.7 / 170.7 | +4791 / +5344 | 29.4 % | 32.86 % | ~50 | 17.8 | 失败 |
 | E | $\Delta V_{TH}/R$ | 10.251 | 198.4 / 219.7 | +2700 / +2909 | 33.1 % | 36.50 % | ~40 | 18.14 | 失败 |
 | D' | $V_{GS}/R$ CTAT | 0.988 | 0.038 / 0.058 | −3695 / −3999 | 23.7 % | 1.20 % | 25,250 | 2.62 | 通过，线敏冠军 |
 | F | Nagata | 10.106 | 156.0 / 156.0 | +4323 / +4323 | 49.7 % | 29.25 % | ~50 | 18.19 | 失败 |
+</div>
 
 11 个结构里只有 3 个通过，这个结果本身说明 0.9 V 下的电流源不好做。D' 用大面积换线敏，Ballo 用 28 nm 原生设计和 trim 换 TC，Park 用更高电源换 TC；三个通过者各自付了不同的账。A/E/F 的 40–50 µm² 则是另一种账: 10 µA 下器件很小，失配自然大，线敏也没有被拓扑压住。
 
@@ -115,6 +119,7 @@ F 的结构也不变，优化落在阈值和尺寸上。三个解都通过了 tr
 
 表 3. A/E/F 的 9 个解 (全 PVT + MC 200)
 
+<div class='center'>
 | 架构 | 解 | Vt | $I_{ref}$ (µA) | 线敏 TT/worst (%/V) | TC TT/worst (ppm/°C) | 面积 (µm²) | MC $\sigma$ | 27 °C spread | 定位 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | best | SVT | 10.000 | 52.5 / 57.3 | 617 / 634 | 44.7 | 5.7 % | 39.9 % | 低 TC/低 MC，线敏 >50 |
@@ -126,6 +131,7 @@ F 的结构也不变，优化落在阈值和尺寸上。三个解都通过了 tr
 | F | best | LVT | 10.00 | 28.17 / 34.67 | 282 / 349 | 92.4 | 5.21 % | 23.1 % | 低 TC，面积接近上限 |
 | F | robust | SVT | 10.00 | **19.57 / 21.62** | 923 / 1045 | 44.3 | **3.96 %** | **22.9 %** | 综合最佳 |
 | F | extreme | SVT | 9.91 | **14.12 / 17.00** | 1735 / 1832 | 74.5 | **1.99 %** | **13.0 %** | 线敏/MC 冠军 |
+</div>
 
 <div class="center"><img src="assets/t28_current_reference/aef_optimization.png"/></div>
 
@@ -141,6 +147,7 @@ F 是这一轮的最大赢家。robust 的 19.57 %/V、923 ppm/°C、3.96 %、44
 
 表 4. 优化前后对比 (各架构取最优解)
 
+<div class='center'>
 | 架构 | 版本 | 线敏 TT/worst (%/V) | TC TT/worst (ppm/°C) | MC $\sigma$ | 27 °C spread | 面积 (µm²) |
 | --- | --- | --- | --- | --- | --- | --- |
 | A | 原版 | 152.7 / 170.7 | 4791 / 5344 | 32.86 % | 29.4 % | ~50 |
@@ -149,6 +156,7 @@ F 是这一轮的最大赢家。robust 的 19.57 %/V、923 ppm/°C、3.96 %、44
 | E | 优化 best | 38.0 / 42.9 | 55 / 74 | 9.39 % | 58.7 % | 54.6 |
 | F | 原版 | 156.0 / 156.0 | 4323 / 4323 | 29.25 % | 49.7 % | ~50 |
 | F | 优化 robust | 19.57 / 21.62 | 923 / 1045 | 3.96 % | 22.9 % | 44.3 |
+</div>
 
 ## 6. 讨论
 
@@ -158,6 +166,7 @@ F 是这一轮的最大赢家。robust 的 19.57 %/V、923 ppm/°C、3.96 %、44
 
 表 5. 优化后的 A/E/F 与 D'/Ballo/Park 对照
 
+<div class='center'>
 | 架构 | 类型 | $I_{ref}$ (µA) | 线敏 (%/V) | TC (ppm/°C) | 面积 (µm²) | MC $\sigma$ | 验证深度 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | D' | $V_{GS}/R$ CTAT | 1 | **0.058** | −3999 | 25,250 | 1.20 % | 全 PVT + MC |
@@ -167,6 +176,7 @@ F 是这一轮的最大赢家。robust 的 19.57 %/V、923 ppm/°C、3.96 %、44
 | F extreme | Nagata | 10 | 14.12 | 1735 | 74.5 | 1.99 % | 全 PVT + MC |
 | E best | $\Delta V_{TH}/R$ | 10 | 38.0 | 55 | 54.6 | 9.39 % | 全 PVT + MC |
 | A robust | beta-multiplier | 10 | 28.9 | 2691 | 32.6 | 10.7 % | 全 PVT + MC |
+</div>
 
 这张表最容易被误读的地方是"谁更好"。如果线敏是硬指标，D'/Ballo/Park 仍然是唯一的选择，A/E/F 差 10–900 倍，没有补救空间。如果面积是硬指标，A/E/F 是唯一能进 100 µm² 的一档，D'/Ballo/Park 至少要大 50 倍。两者之间没有谁替代谁，只有预算不同。
 
@@ -200,15 +210,15 @@ F 是这一轮的最大赢家。robust 的 19.57 %/V、923 ppm/°C、3.96 %、44
 
 ## Reference
 
-[1] Y. Ding, “T28 电流基准架构综合对比,” ver. 2.0, Internal Report, Dec. 2026.
-[2] Y. Ding, “T28 A/E/F 三架构优化,” ver. 1.0, Internal Report, Dec. 2026.
-[3] P. Park, J. Lee, and S. H. Cho, “A PVT-Insensitive Sub-Ranging Current Reference Achieving 11.4-ppm/°C From −20 °C to 125 °C,” *IEEE Journal of Solid-State Circuits*, vol. 59, no. 12, pp. 4057–4067, Dec. 2024, doi: 10.1109/JSSC.2024.3450950.
-[4] A. Ballo, A. D. Grasso, and M. Privitera, “A 6.3-ppm/°C, 100-nA Current Reference With Active Trimming in 28-nm Bulk CMOS Technology,” *IEEE Access*, vol. 10, pp. 108342–108353, 2022, doi: 10.1109/ACCESS.2022.3213828.
-[5] M. Jung and Y. Ji, “A CMOS Voltage Reference with PTAT Current Using DIBL Compensation for Low Line Sensitivity,” *Sensors*, vol. 25, no. 21, Art. no. 6794, 2025, doi: 10.3390/s25216794.
-[6] F. Gagliardi, A. Ria, M. Piotto, and P. Bruschi, “A CMOS Current Reference with Novel Temperature Compensation Based on Geometry-Dependent Threshold Voltage Effects,” *Electronics*, vol. 14, no. 13, Art. no. 2698, 2025, doi: 10.3390/electronics14132698.
-[7] J. Liu, Y. Huang, W. Ge, W. Mo, Y. Wang, F. Yan, K. Sun, B. Xiong, Z. Li, and J. Guan, “A 3.7-nW 248-ppm/°C Subthreshold Self-Biased CMOS Current Reference,” *IEEE Transactions on Very Large Scale Integration (VLSI) Systems*, vol. 33, no. 7, pp. 2024–2028, Jul. 2025, doi: 10.1109/TVLSI.2025.3546730.
-[8] C. Casañas, A. Alvandpour, A. Saberkari, A. F. Ponchet, R. Moreno, O. Saotome, I. Söderquist, and L. Compassi-Severo, “An 1-μA, 25 ppm/°C, PVT Resilient Resistor-Less CMOS Current Reference,” *Microelectronics Journal*, vol. 166, Art. no. 106894, Dec. 2025, doi: 10.1016/j.mejo.2025.106894.
-[9] I.-F. Lin, Y.-C. Tsai, H.-L. Lin, and Y.-T. Liao, “An 18-nW CMOS Current and Voltage Reference Circuit With Low Line Sensitivity and Wide Temperature Range,” *IEEE Solid-State Circuits Letters*, vol. 7, pp. 179–182, 2024, doi: 10.1109/LSSC.2024.3407583.
-[10] B. Razavi, *Design of Analog CMOS Integrated Circuits*, 2nd ed. New York, NY, USA: McGraw-Hill, 2017, ch. 12.
+- [1] Y. Ding, “T28 电流基准架构综合对比,” ver. 2.0, Internal Report, Dec. 2026.
+- [2] Y. Ding, “T28 A/E/F 三架构优化,” ver. 1.0, Internal Report, Dec. 2026.
+- [3] P. Park, J. Lee, and S. H. Cho, “A PVT-Insensitive Sub-Ranging Current Reference Achieving 11.4-ppm/°C From −20 °C to 125 °C,” *IEEE Journal of Solid-State Circuits*, vol. 59, no. 12, pp. 4057–4067, Dec. 2024, doi: 10.1109/JSSC.2024.3450950.
+- [4] A. Ballo, A. D. Grasso, and M. Privitera, “A 6.3-ppm/°C, 100-nA Current Reference With Active Trimming in 28-nm Bulk CMOS Technology,” *IEEE Access*, vol. 10, pp. 108342–108353, 2022, doi: 10.1109/ACCESS.2022.3213828.
+- [5] M. Jung and Y. Ji, “A CMOS Voltage Reference with PTAT Current Using DIBL Compensation for Low Line Sensitivity,” *Sensors*, vol. 25, no. 21, Art. no. 6794, 2025, doi: 10.3390/s25216794.
+- [6] F. Gagliardi, A. Ria, M. Piotto, and P. Bruschi, “A CMOS Current Reference with Novel Temperature Compensation Based on Geometry-Dependent Threshold Voltage Effects,” *Electronics*, vol. 14, no. 13, Art. no. 2698, 2025, doi: 10.3390/electronics14132698.
+- [7] J. Liu, Y. Huang, W. Ge, W. Mo, Y. Wang, F. Yan, K. Sun, B. Xiong, Z. Li, and J. Guan, “A 3.7-nW 248-ppm/°C Subthreshold Self-Biased CMOS Current Reference,” *IEEE Transactions on Very Large Scale Integration (VLSI) Systems*, vol. 33, no. 7, pp. 2024–2028, Jul. 2025, doi: 10.1109/TVLSI.2025.3546730.
+- [8] C. Casañas, A. Alvandpour, A. Saberkari, A. F. Ponchet, R. Moreno, O. Saotome, I. Söderquist, and L. Compassi-Severo, “An 1-μA, 25 ppm/°C, PVT Resilient Resistor-Less CMOS Current Reference,” *Microelectronics Journal*, vol. 166, Art. no. 106894, Dec. 2025, doi: 10.1016/j.mejo.2025.106894.
+- [9] I.-F. Lin, Y.-C. Tsai, H.-L. Lin, and Y.-T. Liao, “An 18-nW CMOS Current and Voltage Reference Circuit With Low Line Sensitivity and Wide Temperature Range,” *IEEE Solid-State Circuits Letters*, vol. 7, pp. 179–182, 2024, doi: 10.1109/LSSC.2024.3407583.
+- [10] B. Razavi, *Design of Analog CMOS Integrated Circuits*, 2nd ed. New York, NY, USA: McGraw-Hill, 2017, ch. 12.
 
 早前那篇 [Reference Current Generation Methods](<Reference Current Generation Methods.md>) 里整理了 beta-multiplier 的平方律推导和电源灵敏度表达式，本文的 A 架构就是那套结构的 T28 尺寸优化版，两篇可以对照着看。
