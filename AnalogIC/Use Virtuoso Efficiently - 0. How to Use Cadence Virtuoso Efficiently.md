@@ -963,8 +963,12 @@ startFinde(); 打开 "Cadence SKILL API Finder", 用于查找函数及其定义
 ; 输入原理图或版图导出代码前记得设置 name 和 fileName (保存路径)
 
 ; 原理图以白底黑字导出, 不带 dotting (已测试过无问题)
-    name = "TEST";
-    fileName = strcat("/home/dy2025/Desktop/Work/00_File_Library/Cadence_Data/", name , "_schematic.png");
+    ; ------------------------------------------------------------------------------------------------------
+    ; ------------------------------------------------------------------------------------------------------
+    name = "TEST"; 如有需要，在这里修改名字
+    fileName = strcat("/data/Work_dy2025/00_File_Library/Cadence_Data/", name , "_layout.png");
+    ; ------------------------------------------------------------------------------------------------------
+    ; ------------------------------------------------------------------------------------------------------
     ; 先修改 dotting, 导出后再修改回来
     schHiDisplayOptions() ; 打开 schematic display options 窗口
     ditting_style = schDisplayOptionsForm->gridType->value ; 记录当前的 dotting 设置
@@ -989,9 +993,16 @@ startFinde(); 打开 "Cadence SKILL API Finder", 用于查找函数及其定义
     hiFormDone(schDisplayOptionsForm) ; 关闭 schDisplayOptionsForm
     shell(strcat("xdg-open ", fileName)) ; 打开刚刚导出的 schematic 图片以进行预览
 
+
+
+
 ; 版图以白底彩色样式导出, 不带 dotting
+    ; ------------------------------------------------------------------------------------------------------
+    ; ------------------------------------------------------------------------------------------------------
     name = "TEST"; 如有需要，在这里修改名字
-    fileName = strcat("/home/dy2025/Desktop/Work/00_File_Library/Cadence_Data/", name , "_layout.png");
+    fileName = strcat("/data/Work_dy2025/00_File_Library/Cadence_Data/", name , "_layout.png");
+    ; ------------------------------------------------------------------------------------------------------
+    ; ------------------------------------------------------------------------------------------------------
     ; 先修改 dotting 和 axes, 导出后再修改回来
     leHiEditDisplayOptions() ; 打开 display options 窗口
     ditting_style = leDisplayOptionsForm->gridType->value ; 记录当前的 dotting 设置
@@ -1023,6 +1034,8 @@ startFinde(); 打开 "Cadence SKILL API Finder", 用于查找函数及其定义
     geNetNameDisplayOptionForm->netNameEnabled->value= netname_enable ; 恢复 netname 设置
     hiFormDone(geNetNameDisplayOptionForm)
     shell(strcat("xdg-open ", fileName)) ; 打开刚刚导出的 layout 图片以进行预览
+
+
 ```
 
 
