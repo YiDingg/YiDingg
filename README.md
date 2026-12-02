@@ -37,32 +37,32 @@ My Technology Stack:
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C592%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C593%20hrs%204%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-39%20hrs%2054%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1531-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1512-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.88%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                131 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
-🌆 Daytime                659 commits         ████████░░░░░░░░░░░░░░░░░   30.91 % 
-🌃 Evening                670 commits         ████████░░░░░░░░░░░░░░░░░   31.43 % 
-🌙 Night                  672 commits         ████████░░░░░░░░░░░░░░░░░   31.52 % 
+🌞 Morning                138 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
+🌆 Daytime                659 commits         ████████░░░░░░░░░░░░░░░░░   30.81 % 
+🌃 Evening                670 commits         ████████░░░░░░░░░░░░░░░░░   31.32 % 
+🌙 Night                  672 commits         ████████░░░░░░░░░░░░░░░░░   31.42 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   303 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
-Tuesday                  264 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
-Wednesday                271 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.71 % 
-Thursday                 349 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
-Friday                   344 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
-Saturday                 256 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
-Sunday                   345 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
+Monday                   303 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
+Tuesday                  264 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
+Wednesday                278 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
+Thursday                 349 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.32 % 
+Friday                   344 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
+Saturday                 256 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.97 % 
+Sunday                   345 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
 ```
 
 
@@ -70,15 +70,16 @@ Sunday                   345 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 5 hrs 1 min         ███████████████░░░░░░░░░░   59.80 % 
-MATLAB                   1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
-Text                     54 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.73 % 
-INI                      36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
-Bash                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
+Markdown                 4 hrs 4 mins        ██████████████░░░░░░░░░░░   55.30 % 
+MATLAB                   1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
+Text                     53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
+INI                      36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.18 % 
+Bash                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
 
 🐱‍💻 Projects: 
-GH.YiDingg               8 hrs 19 mins       █████████████████████████   98.94 % 
-GH.MiscReports           5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
+GH.YiDingg               7 hrs 8 mins        ████████████████████████░   96.80 % 
+Unknown Project          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
+GH.MiscReports           5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -104,7 +105,7 @@ Verilog                  1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/YiDingg/YiDingg/main/assets/bar_graph.png)
 
 
- Last Updated on 2026.12.01 08:37 UTC
+ Last Updated on 2026.12.02 15:12 UTC
 <!--END_SECTION:waka-->
 
 
