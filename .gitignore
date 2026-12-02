@@ -12,3 +12,6 @@ _sidebar_v*.md
 /bash*.bash
 /markdown*.md
 /python*.py
+/text*.bash
+/cdsinit*.Ini
+/matlab*.m
