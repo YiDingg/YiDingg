@@ -1,8 +1,10 @@
-# Self-Biased Current Sources/Generators in TSMC 28 nm - From Literature Screening to an Optimized A/E/F Family
+# Overview and Verification of Self-Biased Current Sources/Generators using tsmcN28
 
 > [!Note|style:callout|label:Infor]
 > Initially published by YiDingg (assistanted by AI agent) at 07:10 on 2026-12-02 in Beijing.
 > dingyi233@mails.ucas.ac.cn
+>
+> 本地预览版: 图片使用仓库内 assets/ 相对路径, 图床未开公共读时用这个版本; 正式版见同名文件 (图片走 OSS 图床)。
 
 ## Introduction
 
@@ -48,7 +50,7 @@ $$
 
 这一轮一共筛了 11 个结构。7 个来自近几年的论文 (Park [3]、Ballo [4]、Jung [5]、Gagliardi [6]、TVLSI [7]、Casañas [8]、Lin [9])，4 个是手里已有的 A/E/D'/F。线敏低于 50 %/V 视为可行，这是 0.9 V 电源下对静态电流源的最低要求。
 
-<div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2026-12-02-07-12-23_t28-current-reference_t28_all_arch_compare.png"/></div>
+<div class="center"><img src="assets/t28_current_reference/t28_all_arch_compare.png"/></div>
 
 > 图 1. T28 电流源架构综合对比。(a) 线敏 vs TC，A/E/D'/F 取全 PVT 最差角点，网上架构取 TT 值，绿色区域为线敏低于 50 %/V；(b) core 面积 (公式估算，对数坐标)，D' 2 pF 为待验证估算。A/E/D'/F 为全 PVT + MC，网上架构为 quick + TC；TVLSI/Casañas 为近似重建。
 
@@ -137,7 +139,7 @@ F 的结构也不变，优化落在阈值和尺寸上。三个解都通过了 tr
 
 </div>
 
-<div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2026-12-02-07-10-00_t28-current-reference_aef_optimization.png"/></div>
+<div class="center"><img src="assets/t28_current_reference/aef_optimization.png"/></div>
 
 > 图 2. A/E/F 9 个解的对比。(a) 线敏 vs TC，横轴对数坐标，绿色虚线为 50 %/V；实心为 best、半透明为 robust、空心为 extreme，颜色区分 A/E/F。(b) core 面积，灰色虚线为 100 µm² 上限。数据取 9 解全 PVT + MC 200 的 TT 值。
 
