@@ -37,32 +37,32 @@ My Technology Stack:
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C593%20hrs%204%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C595%20hrs%204%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-39%20hrs%2054%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-39%20hrs%2057%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1512-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1568-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.88%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                138 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
-🌆 Daytime                659 commits         ████████░░░░░░░░░░░░░░░░░   30.81 % 
-🌃 Evening                670 commits         ████████░░░░░░░░░░░░░░░░░   31.32 % 
-🌙 Night                  672 commits         ████████░░░░░░░░░░░░░░░░░   31.42 % 
+🌞 Morning                138 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
+🌆 Daytime                659 commits         ████████░░░░░░░░░░░░░░░░░   30.74 % 
+🌃 Evening                670 commits         ████████░░░░░░░░░░░░░░░░░   31.25 % 
+🌙 Night                  677 commits         ████████░░░░░░░░░░░░░░░░░   31.58 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   303 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
-Tuesday                  264 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
-Wednesday                278 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
-Thursday                 349 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.32 % 
-Friday                   344 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
-Saturday                 256 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.97 % 
-Sunday                   345 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
+Monday                   303 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.13 % 
+Tuesday                  264 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.31 % 
+Wednesday                278 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
+Thursday                 354 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
+Friday                   344 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.04 % 
+Saturday                 256 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
+Sunday                   345 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.09 % 
 ```
 
 
@@ -70,22 +70,36 @@ Sunday                   345 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 4 hrs 4 mins        ██████████████░░░░░░░░░░░   55.30 % 
-MATLAB                   1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
-Text                     53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-INI                      36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.18 % 
-Bash                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
+Markdown                 5 hrs 38 mins       █████████████████░░░░░░░░   68.09 % 
+MATLAB                   1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.20 % 
+Text                     53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
+Bash                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
+Objective-C              10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
 
 🐱‍💻 Projects: 
-GH.YiDingg               7 hrs 8 mins        ████████████████████████░   96.80 % 
-Unknown Project          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
-GH.MiscReports           5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
+GH.YiDingg               8 hrs 3 mins        ████████████████████████░   97.15 % 
+Unknown Project          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+GH.MiscReports           5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 2 mins (0.6%)
+
+✍️ 0 lines written by AI, 499 lines written by hand (0.0% AI-written)
+
+🔤 0 Input Tokens, 0 Output Tokens
+
+💵 $0.00 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 2 AI Prompts
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 23 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TeX** 
@@ -105,7 +119,7 @@ Verilog                  1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/YiDingg/YiDingg/main/assets/bar_graph.png)
 
 
- Last Updated on 2026.12.02 15:12 UTC
+ Last Updated on 2026.12.03 19:45 UTC
 <!--END_SECTION:waka-->
 
 
