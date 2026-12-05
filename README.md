@@ -37,11 +37,11 @@ My Technology Stack:
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C595%20hrs%204%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C598%20hrs%2026%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-39%20hrs%2057%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1568-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1507-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.88%20million%20lines%20of%20code-blue?style=flat)
 
@@ -70,24 +70,24 @@ Sunday                   345 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 5 hrs 38 mins       █████████████████░░░░░░░░   68.09 % 
-MATLAB                   1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.20 % 
-Text                     53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-Bash                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
-Objective-C              10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+Markdown                 7 hrs 44 mins       ████████████████████░░░░░   78.55 % 
+Text                     53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.11 % 
+MATLAB                   53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
+Git Config               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 
 🐱‍💻 Projects: 
-GH.YiDingg               8 hrs 3 mins        ████████████████████████░   97.15 % 
-Unknown Project          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
-GH.MiscReports           5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+GH.YiDingg               9 hrs 37 mins       ████████████████████████░   97.61 % 
+Unknown Project          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+GH.MiscReports           5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.91 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 mins (0.6%)
+⏱ AI Coding Time: 2 mins (0.51%)
 
-✍️ 0 lines written by AI, 499 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 561 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
@@ -119,7 +119,7 @@ Verilog                  1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/YiDingg/YiDingg/main/assets/bar_graph.png)
 
 
- Last Updated on 2026.12.03 19:45 UTC
+ Last Updated on 2026.12.05 01:07 UTC
 <!--END_SECTION:waka-->
 
 
