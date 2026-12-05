@@ -3,6 +3,7 @@
 > [!Note|style:callout|label:Infor]
 > Initially published by YiDingg (assistanted by AI agent) at 07:10 on 2026-12-02 in Beijing.
 > Revised 2026-12-03: 按「问题 → 方法 → 结果 → 取流 → 讨论」重排，口径与符号统一。
+> Revised 2026-12-05: 补 3.4 节: PDK 5 nm 网格落地、九解实际电流与 PVT/MC 复核。
 > dingyi233@mails.ucas.ac.cn
 
 ## Introduction
@@ -185,13 +186,45 @@ F 的三个解最整齐。robust 的 19.57 %/V、923 ppm/°C、3.96 %、44.3 µm
 
 </div>
 
+### 3.4 从优化值到可落地值: PDK 网格的代价
+
+上面的九解是优化器给出的值。把它们写回 Virtuoso 时，T28 的器件 CDF 会按 5 nm 网格重新取整: `l=597n` 变成 `595n`，`Wfg=1.693u` 变成 `1.695u`。53 处尺寸发生变化，单器件最多 3.2 %，看起来可以忽略。
+
+实际不是。九个解在 Vout = 0.3 V 的镜像输出上重测，电流变化 −8.8 % ~ +26.9 % (表 8)。E 系三个解最大: 它们的 M2/M1 尺寸比接近 1，beta-multiplier 的电流与 $(1-1/\sqrt{K})^2$ 成正比，K 在 1 附近时对尺寸比很敏感，0.5 % 的宽度变化可以放大成 25 % 的电流。A 系 K 离 1 较远，只变 1.6~8.2 %；F 系介于两者之间。
+
+表 8. PDK 网格落地前后的输出电流 (IOUT_PR, Vout = 0.3 V, TT/27 °C)
+
+<div class='center'>
+
+| 解 | 优化值 (µA) | 落地值 (µA) | Δ | 解 | 优化值 (µA) | 落地值 (µA) | Δ |
+| --- | ---: | ---: | ---: | --- | ---: | ---: | ---: |
+| A best | 7.83 | 7.96 | +1.6 % | E best | 7.49 | 9.42 | +25.9 % |
+| A extreme | 8.62 | 9.33 | +8.2 % | E extreme | 7.71 | 9.60 | +24.5 % |
+| A robust | 9.25 | 9.52 | +2.9 % | E robust | 7.43 | 9.43 | +26.9 % |
+| F best | 8.40 | 7.66 | −8.8 % | F extreme | 9.18 | 9.55 | +4.0 % |
+| F robust | 9.16 | 9.73 | +6.3 % | | | | |
+
+</div>
+
+线敏和 TC 没有跟着变差。按 5 角 × 3 温 × 3 电源 + MC 200 重新复核 (图 9)，最差角线敏在 7 个解上下降 3.6~6.8 %/V，最差 \|TC\| 在 8 个解上下降，MC σ 变化不到 1.4 个百分点。E best 的 TC 从 186 降到 95 ppm/°C，E robust 从 306 降到 198 ppm/°C。这组数据里，代价集中在绝对电流偏离 10 µA，比例指标反而略好。
+
+<div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2026-12-05-21-17-19_t28-current-reference_pvt_mc_before_after.png"/></div>
+
+> 图 9. PDK 落地前后的 PVT 与 MC 对比。(a) TT/27 °C/0.9 V 的 Iout；(b) 5 角中最差线敏；(c) 5 角中最差 |TC|；(d) MC 200 的相对标准差。蓝色为优化值网表，橙色为按 5 nm 网格落地后的网表，两路镜像输出接 0.3 V。
+
+<div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2026-12-05-21-17-19_t28-current-reference_virtuoso_a_extreme_landed.png"/></div>
+
+> 图 10. 落地后的 A extreme 原理图 (Virtuoso 画布)。器件旁标注为落地值: M1/M6 1.695u/595n，M2 2.37u/205n，M3/M4/M5 2.57u/615n；R1 不参与网格夹取，保持 15.6489u/1u。
+
+优化器在 1 nm 级找解，工艺只能落 5 nm，这中间的差不是格式问题。做参数迭代前，搜索步长最好直接对齐网格；否则优化预算会花在落不了地的点上，落地后电流还要重新标定。
+
 ## 4. 输出怎么取: 环内源极不是电流输出端
 
 前面所有 10 µA 的指标，都是在 iout 短接到地的条件下测的。这个端口能不能对外供流，要看它在环里的位置。先把四个解的原理图摆出来，后面的讨论都对着这四张图看。
 
 ### 4.1 四个解的原理图
 
-图 3 到图 6 是四个 10 µA 解的 Canvas 原理图。器件宽度按 fW / mulW / totalW 三种口径标注，电阻按 L 与 W_R 标注；E 与 F 的图上还标出了镜像栅节点 nG1/nGp 与 vbn/vbp，也就是 4.3 节两条复制路径要接的栅压。
+图 3 到图 6 是四个 10 µA 解的 Canvas 原理图。器件宽度按 fW / mulW / totalW 三种口径标注，电阻按 L 与 W_R 标注；E 与 F 的图上还标出了镜像栅节点 nG1/nGp 与 vbn/vbp，也就是 4.3 节两条复制路径要接的栅压。图上的尺寸是优化规划值，落地后的实际值见 3.4 节，两者相差在 5 nm 网格上。
 
 <div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2026-12-03-01-47-17_t28-current-reference_arch_A_extreme.png"/></div>
 
@@ -333,7 +366,7 @@ A 结构同理。beta-multiplier 的支路电流在 M4/M1 上，iout 也必须�
 
 ### 5.3 这些数字的边界
 
-面积、功耗和失配的口径见 2.1，这里只列本文数字不能外推的部分。所有结果都是前仿，面积是公式估算，不是版图；F best 的 92.4 µm² 已经贴着 100 µm² 上限。A best 的线敏 52.5 %/V 超过 50，是按"三解都要"的要求保留并标注的，不是可行解；A alt67 没跑 MC，不能直接签核。
+面积、功耗和失配的口径见 2.1，这里只列本文数字不能外推的部分。所有结果都是前仿，面积是公式估算，不是版图；F best 的 92.4 µm² 已经贴着 100 µm² 上限。A best 的线敏 52.5 %/V 超过 50，是按"三解都要"的要求保留并标注的，不是可行解；A alt67 没跑 MC，不能直接签核。表 3 与表 4 是优化规划值；按 PDK 5 nm 网格落地后的尺寸、电流与 PVT/MC 复核见 3.4 节，表 8 是两者之差。
 
 失配只跑了 200 次 mismatch，工艺角由 PVT 覆盖，没有做全局工艺加失配的联合 MC。E 的 spread 58.7–74.9 % 明显大于 F 的 13.0–23.1 %，原因是 M2 短 L 的 DIBL 和 PMOS 镜像的 $\lambda$，不是搜索不够。Ballo 和 Park 仍是 quick + TC，选它们之前要补全 PVT + MC。A/E/F 是 10 µA，D'/Ballo/Park 是 1 µA，线敏和 TC 不能直接横比。
 
@@ -346,6 +379,7 @@ A 结构同理。beta-multiplier 的支路电流在 M4/M1 上，iout 也必须�
 5. 与 D'/Ballo/Park 相比，A/E/F 的线敏仍差 10–900 倍，但面积小 50–780 倍；两条路线服务不同的面积预算。
 6. 若线敏低于 2 %/V 是硬指标，仍应选 D'/Ballo/Park；若面积必须进 100 µm²，F robust 是当前最均衡的解。
 7. iout 是反馈环内 M1 的源极，本身没有 Vout 范围与 rout；对外供流要把它接 VSS，再复制 M1 作镜像 (9.8~10.2 µA，Vout 高于 0.09–0.12 V 进入 ±10 % 平台，rout 1.6~3.1 MΩ)。F 结构不要复制 M4，它的 PMOS 支路电流与 10 µA 不一致。
+8. PDK 的 5 nm 网格会把 1 nm 级的优化值夹到可落地值，单器件最多 3.2 %，但在 K≈1 的 beta-multiplier 上会放大成 27 % 的电流。参数迭代开始前先把搜索步长对齐工艺网格，迭代后按落地值重评指标。
 
 ## Reference
 
