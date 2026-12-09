@@ -37,7 +37,7 @@ My Technology Stack:
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C602%20hrs%2051%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C603%20hrs%2010%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-39%20hrs%2057%20mins-blue?style=flat)
 
@@ -70,23 +70,22 @@ Sunday                   345 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 9 hrs 42 mins       ███████████████████████░░   93.33 % 
-Other                    27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
-Git Config               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
-Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+Markdown                 9 hrs 51 mins       ███████████████████████░░   93.43 % 
+Other                    27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 % 
+Git Config               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
+Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.00 % 
 JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 🐱‍💻 Projects: 
-GH.YiDingg               10 hrs 15 mins      █████████████████████████   98.59 % 
-Unknown Project          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
+GH.YiDingg               10 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 mins (0.48%)
+⏱ AI Coding Time: 2 mins (0.47%)
 
-✍️ 0 lines written by AI, 679 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 668 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
@@ -118,7 +117,7 @@ Verilog                  1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/YiDingg/YiDingg/main/assets/bar_graph.png)
 
 
- Last Updated on 2026.12.08 06:09 UTC
+ Last Updated on 2026.12.09 03:50 UTC
 <!--END_SECTION:waka-->
 
 
