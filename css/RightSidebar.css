@@ -182,3 +182,132 @@ aside.nav:empty {
 }
 /*                                             */
 /* ----------- 自定义右侧Toc样式 -------------- */
+
+/* ---------- P0: 响应式目录 (2026-12-12) ---------- */
+/* 小于 1400 px 时目录不再占正文上方整块, 改为一行折叠条 */
+.toc-toggle {
+    display: none;
+}
+
+@media screen and (max-width: 1400px) {
+    .content {
+        display: block;
+    }
+
+    .markdown-section {
+        margin: 0 auto;
+    }
+
+    .content > .nav {
+        width: 90%;
+        max-width: 870px;
+        margin: 0 auto 12px;
+    }
+
+    .page_toc {
+        position: static;
+        top: auto;
+        left: auto;
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        margin: 0;
+        padding: 0;
+        border: 1px solid #e3e6ea;
+        border-radius: 8px;
+        background: #fff;
+        box-shadow: none;
+        overflow: visible;
+    }
+
+    .page_toc p.title {
+        display: none;
+    }
+
+    .toc-toggle {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        width: 100%;
+        margin: 0;
+        padding: 10px 14px;
+        border: 0;
+        border-radius: 8px;
+        background: transparent;
+        color: #303030;
+        font: inherit;
+        font-size: 14px;
+        line-height: 1.4;
+        text-align: left;
+        cursor: pointer;
+    }
+
+    .toc-toggle:hover {
+        background: #f7f8fa;
+    }
+
+    .toc-toggle-count {
+        margin-left: auto;
+        color: #8a919e;
+        font-size: 12px;
+    }
+
+    .toc-chevron {
+        width: 8px;
+        height: 8px;
+        border-right: 1.5px solid #6b7280;
+        border-bottom: 1.5px solid #6b7280;
+        transform: rotate(45deg);
+        transition: transform 0.2s ease;
+    }
+
+    .page_toc:not(.is-collapsed) .toc-chevron {
+        transform: rotate(-135deg);
+    }
+
+    .page_toc.is-collapsed ul {
+        display: none;
+    }
+
+    .page_toc ul {
+        margin: 0;
+        padding: 2px 14px 12px;
+        max-height: 50vh;
+        overflow-y: auto;
+    }
+}
+
+/* 目录条与正文同宽, 跟随现有正文断点 */
+@media screen and (min-width: 1201px) and (max-width: 1400px) {
+    .content > .nav {
+        width: 90%;
+        max-width: 870px;
+    }
+}
+
+@media screen and (min-width: 901px) and (max-width: 1200px) {
+    .content > .nav {
+        width: 80%;
+        max-width: none;
+    }
+}
+
+@media screen and (min-width: 769px) and (max-width: 900px) {
+    .content > .nav {
+        width: 90%;
+        max-width: none;
+    }
+}
+
+/* 768 px 及以下正文为全宽 (移动端注入样式), 目录条同步全宽 */
+@media screen and (max-width: 768px) {
+    .content > .nav {
+        width: 100%;
+        max-width: none;
+        margin-bottom: 12px;
+    }
+}
+/* ---------- P0: 响应式目录结束 ---------- */
+
+/*                                             */
+/* ----------- 自定义右侧Toc样式 -------------- */

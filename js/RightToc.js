@@ -148,7 +148,23 @@ function plugin(hook, vm) {
         var container = document.createElement("div");
         container.setAttribute("class", "page_toc");
 
+        // P0: 小于 1400 px 时目录折成一行, 默认收起
+        toc.id = "page-toc-list";
+        var tocCount = toc.getElementsByTagName("a").length;
+        var toggle = document.createElement("button");
+        toggle.type = "button";
+        toggle.className = "toc-toggle";
+        toggle.setAttribute("aria-controls", "page-toc-list");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.innerHTML =
+            '<span class="toc-toggle-label">本页目录</span>' +
+            '<span class="toc-toggle-count">' +
+            tocCount +
+            " 节</span>" +
+            '<span class="toc-chevron" aria-hidden="true"></span>';
+
         container.appendChild(title);
+        container.appendChild(toggle);
         container.appendChild(toc);
 
         // Existing TOC
@@ -159,6 +175,20 @@ function plugin(hook, vm) {
         }
 
         nav.appendChild(container);
+
+        // P0: 仅在小屏折叠; 切换文章时回到收起态
+        var mq = window.matchMedia("(max-width: 1400px)");
+        var applyTocState = function () {
+            var collapsed = mq.matches;
+            container.classList.toggle("is-collapsed", collapsed);
+            toggle.setAttribute("aria-expanded", String(!collapsed));
+        };
+        applyTocState();
+        toggle.addEventListener("click", function () {
+            var collapsed = container.classList.toggle("is-collapsed");
+            toggle.setAttribute("aria-expanded", String(!collapsed));
+        });
+        mq.onchange = applyTocState;
     });
 }
 

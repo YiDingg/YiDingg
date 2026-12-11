@@ -305,3 +305,100 @@ body.close .content {
     border-left: rgb(71, 79, 179) solid 5px;
     padding-left: 5px;
 }
+
+/* ---------- P0: 侧栏开关位置 (2026-12-12) ---------- */
+/* 桌面: 275 px 底栏改为 40 px 方形按钮, 侧栏底部留白避免遮住最后几条链接 */
+@media screen and (min-width: 769px) {
+    .sidebar {
+        padding-bottom: 64px;
+    }
+
+    .sidebar-toggle {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        padding: 8px;
+        bottom: 14px;
+        left: 14px;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.92);
+        box-shadow: 0 2px 8px rgba(16, 24, 40, 0.12);
+    }
+
+    body.close .sidebar-toggle {
+        width: 40px;
+    }
+
+    .sidebar-toggle span,
+    .sidebar-toggle span:last-child {
+        width: 20px;
+        height: 3px;
+        margin: 0 0 4px 0;
+    }
+
+    .sidebar-toggle span:last-child {
+        margin-bottom: 0;
+    }
+}
+
+/* 移动: 左下 40 px 按钮改为右下 52 px 圆形 FAB */
+@media screen and (max-width: 768px) {
+    .sidebar-toggle {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        left: auto;
+        right: 16px;
+        bottom: calc(16px + env(safe-area-inset-bottom));
+        width: 52px;
+        height: 52px;
+        padding: 14px;
+        border-radius: 50%;
+        background: #3f51b5;
+        box-shadow: 0 6px 18px rgba(63, 81, 181, 0.35);
+        z-index: 40;
+    }
+
+    .sidebar-toggle span,
+    .sidebar-toggle span:last-child {
+        width: 22px;
+        height: 2.5px;
+        margin: 0 0 4px 0;
+        background-color: #fff;
+    }
+
+    .sidebar-toggle span:last-child {
+        margin-bottom: 0;
+    }
+
+    body.close .sidebar-toggle {
+        width: 52px;
+        background-color: #3f51b5;
+    }
+
+    /* 抽屉改为覆盖正文, 不再把 390 px 宽的内容整体推出屏幕 */
+    body.close .content {
+        transform: none;
+    }
+
+    /* 覆盖式抽屉需要不透明白底, 否则正文会透上来 */
+    .sidebar {
+        background-color: #fff;
+        box-shadow: 2px 0 16px rgba(16, 24, 40, 0.12);
+    }
+
+    /* 给右下 FAB 留出空间, 避免遮住正文最后几行 */
+    .content .markdown-section {
+        padding-bottom: 88px;
+    }
+
+    /* 回到顶部按钮上移, 给 FAB 让出右下角 (插件用行内 bottom, 需 !important) */
+    .backTop {
+        bottom: calc(84px + env(safe-area-inset-bottom)) !important;
+    }
+}
+/* ---------- P0: 侧栏开关位置结束 ---------- */
