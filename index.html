@@ -168,7 +168,7 @@
 
                 /* 页面最近修改时间 */
                 timeUpdater: {
-                    text: "<div align='right' width='100%' style='color:gray;font-size:12px;margin-top:50px;'> Last updated time: {docsify-updated}</div>",
+                    text: "<div align='right' width='100%' style='color:gray;font-size:12px;margin-top:50px;'> Last updated time: {page-updated}</div>",
                     /* formatUpdated: "  {YYYY}.{MM}.{DD} {HH}:{mm}", */
                     formatUpdated: "  {YYYY}-{MM}-{DD}",
                 },
@@ -374,6 +374,8 @@
         <script src="js/FrontBackPageNav.js"></script>
         <!--不蒜子访问统计-->
         <script async src="js/VisitCount.js"></script>
+        <!-- 每篇文章的最后修改日期表 (发布前由脚本生成) -->
+        <script src="js/LastModified.js"></script>
         <!-- 页面最近修改时间 -->
         <script src="js/LastUpdateTime.js"></script>
         <!-- 回到顶部 -->

@@ -6,11 +6,22 @@ let defaultDocsifyUpdatedOptions = {
     whereToPlace: "bottom",
 };
 
+function pageUpdated(route) {
+    var map = window.__LAST_MODIFIED__ || {},
+        file = (route && (route.file || route.path)) || "";
+    try {
+        file = decodeURIComponent(file);
+    } catch (e) {}
+    file = String(file).replace(/^\/+/, "");
+    return map[file] || "未知";
+}
+
 function plugin(t, d) {
     let o = d.config.timeUpdater.text,
         i = String(d.config.timeUpdater.whereToPlace).toLowerCase();
-    t.beforeEach(function (t) {
-        return "top" !== i ? t + "\n\n" + o : o + "\n\n" + t;
+    t.beforeEach(function (content) {
+        var text = o.replace(/\{page-updated\}/g, pageUpdated(d.route));
+        return "top" !== i ? content + "\n\n" + text : text + "\n\n" + content;
     });
 }
 
