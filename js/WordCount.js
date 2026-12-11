@@ -7,7 +7,7 @@ var defaultOptions = {
     /* float: "left", */
     /* fontsize: "0.9em", */
     /* color: "rgb(170,170,170)", */
-    language: "english",
+    language: "chinese",
     isExpected: !0,
 };
 function plugin(t, n) {

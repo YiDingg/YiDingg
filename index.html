@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
     <head>
         <!-- html settings -->
         <meta charset="UTF-8" />
@@ -8,7 +8,7 @@
             name="viewport"
             content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no, viewport-fit=cover"
         />
-        <meta name="description" content="" />
+        <meta name="description" content="Yi Ding 的模拟集成电路笔记与博客: 电路设计、仿真、版图、工艺与学习记录。" />
 
         <!-- 引入CSS文件 -->
         <link rel="stylesheet" href="css/vue.css" />
@@ -136,9 +136,9 @@
                     // 支持本地化
                     placeholder: {
                         "/zh-cn/": "搜索",
-                        "/": "Type to search (refresh before using)",
+                        "/": "搜索文章…",
                     },
-                    noData: "no results",
+                    noData: "没有找到结果",
                     depth: 1,
                     hideOtherSidebarContent: true,
                     namespace: "Docsify-Guide",
@@ -309,7 +309,7 @@
 
                 /* docsify-footer-enh  */
                 footer: {
-                    copy: "<span>Copyright &copy; 2024 ~ 2025 Yi Ding. All rights reserved.</span>",
+                    copy: "<span>Copyright &copy; 2024 ~ 2026 Yi Ding. All rights reserved.</span>",
                     auth: " ",
                     pre: "<hr/>",
                     style: "text-align: right;",
@@ -322,6 +322,32 @@
                             zIndex:-1
                         }, */
             };
+        </script>
+
+        <script>
+            // 2C: 给 404 页面加 body 类, 用于隐藏评论、字数与更新时间
+            (function () {
+                var pending = false;
+                function mark404() {
+                    var h1 = document.querySelector(".markdown-section h1");
+                    var is404 =
+                        !!h1 && h1.textContent.trim().slice(0, 3) === "404";
+                    document.body.classList.toggle("is-404", is404);
+                }
+                function schedule() {
+                    if (pending) return;
+                    pending = true;
+                    requestAnimationFrame(function () {
+                        pending = false;
+                        mark404();
+                    });
+                }
+                new MutationObserver(schedule).observe(document.body, {
+                    childList: true,
+                    subtree: true,
+                });
+                document.addEventListener("DOMContentLoaded", mark404);
+            })();
         </script>
 
         <!-- ----------------- import .js files below ------------------ -->
