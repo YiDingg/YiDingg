@@ -296,7 +296,7 @@ D_pulse = 0.01;
 
 ## 9. PLL testbench explanation
 
-之前交付的原理图库和前仿报告中，没有对 testbench 使用方法和参数设置进行详细说明，后来在前仿报告 [202510_onc18_CPPLL_ultra_low_lower (docs-3) 2026.01.06 锁相环前仿报告](<AnalogICDesigns/202510_onc18_CPPLL_ultra_low_lower (docs-3) 2026.01.06 锁相环前仿报告 CP-PLL pre-layout simulation report.md>) 中作了补充，又顺便单独整理出来方便差异，详见附属文档：[202510_onc18_CPPLL_ultra_low_lower (docs-4) 2026.01.27 锁相环 testbench 使用说明 PLL testbench explanation](<AnalogICDesigns/202510_onc18_CPPLL_ultra_low_lower (docs-4) 2026.01.27 锁相环 testbench 使用说明 PLL testbench explanation.md>)。
+之前交付的原理图库和前仿报告中，没有对 testbench 使用方法和参数设置进行详细说明，后来在前仿报告 [202510_onc18_CPPLL_ultra_low_lower (docs-3) 2026.01.06 锁相环前仿报告](<AnalogICDesigns/202510_onc18_CPPLL_ultra_low_lower (docs-3) 2026.01.06 锁相环前仿报告 CP-PLL pre-layout simulation report.md>) 中作了补充，又顺便单独整理出来方便差异，详见附属文档：[202510_onc18_CPPLL_ultra_low_lower (docs-4) 2026.01.27 锁相环 testbench 使用说明 PLL testbench explanation](<AnalogICDesigns/202510_onc18_CPPLL_ultra_low_lower (docs-4) 2026.01.27 锁相环 testbench 使用说明.md>)。
 
 
 

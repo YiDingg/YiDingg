@@ -6,8 +6,8 @@ WSETD, standing for *Writing Standards of Easy-read Technical Document*, is a se
 
 ## Contents
 
-- [WSETD (1): Chinese Document](Projects\WSETD\WSETD(1)-ChineseDocument.md)
-- [WSETD (2): Englsih Document](Projects\WSETD\WSETD(2)-EnglishDocument.md)
+- [WSETD (1): Chinese Document](<Projects/WSETD/WSETD(1)-ChineseDocument.md>)
+- [WSETD (2): Englsih Document](<Projects/WSETD/WSETD(2)-EnglishDocument.md>)
 
 ## License
 

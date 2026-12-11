@@ -667,7 +667,7 @@ xxx
 
 ## 2026.10.19 LUP 相关学习
 
-详见 [Virtuoso Tutorials - 22. Detailed Explanation of Latch-Up and Fixing LUP DRC.md](<AnalogIC/Virtuoso Tutorials - 22. Detailed Explanation of Latch-Up and Fixing LUP DRC.md>)
+详见 [Virtuoso Tutorials - 22. Detailed Explanation of Latch-Up and Fixing LUP DRC.md](<AnalogIC/Virtuoso Tutorials - 22. Detailed Explanations of Latch-Up and Fixing LUP DRC in tsmcN28.md>)
 
 ## 2026.10.19 virtuoso 默认设置修改
 
@@ -680,7 +680,7 @@ envLoadFile("/home/dy2025/Desktop/Work/AA_Workspace_tsmcN28/.cdsenv")
 
 ## 2026.10.21 ~ 2026.10.23 LUP 学习及 DRC 排查
 
-详见 [Virtuoso Tutorials - 22. Detailed Explanation of Latch-Up and Fixing LUP DRC.md](<AnalogIC/Virtuoso Tutorials - 22. Detailed Explanation of Latch-Up and Fixing LUP DRC.md>)
+详见 [Virtuoso Tutorials - 22. Detailed Explanation of Latch-Up and Fixing LUP DRC.md](<AnalogIC/Virtuoso Tutorials - 22. Detailed Explanations of Latch-Up and Fixing LUP DRC in tsmcN28.md>)
 
 ## 2026.10.22 CP_basic_v1 版图与后仿
 

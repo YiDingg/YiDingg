@@ -20,7 +20,7 @@
 
 - 📝 **Projects**
     
-    - [An Sub-Sampling PLL (SS-PLL) in TSMC 28nm Technology](<>)
+    - **An Sub-Sampling PLL (SS-PLL) in TSMC 28nm Technology**
         - **1. Related Documents:**
         - [Analog and Digital Split-Tuned VCO and PLL](<AnalogIC/Analog and Digital Split-Tuned VCO and PLL.md>)
         - **2. Project Records:**
@@ -78,7 +78,7 @@
         - [(docs-1) 2025.11.13 PLL 性能评估结果 (Digital 1.25V or 0.625V)](<AnalogICDesigns/202510_onc18_CPPLL_ultra_low_lower (docs-1) 2025.11.13 PLL 性能评估结果 (Digital 1.25V or 0.625V).md>)
         - [(docs-2) 2025.12.19 电源上升纹波导致的输出频率波动问题](<AnalogICDesigns/202510_onc18_CPPLL_ultra_low_lower (docs-2) 2025.12.19 电源上升纹波导致的输出频率波动问题.md>)
         - [(docs-3) 2026.01.06 锁相环前仿报告 CP-PLL pre-layout simulation report](<AnalogICDesigns/202510_onc18_CPPLL_ultra_low_lower (docs-3) 2026.01.06 锁相环前仿报告 CP-PLL pre-layout simulation report.md>)
-        - [(docs-4) 2026.01.xx 锁相环后仿报告 CP-PLL post-layout simulation report](<AnalogICDesigns/202510_onc18_CPPLL_ultra_low_lower (docs-4) 2026.01.xx 锁相环后仿报告 CP-PLL post-layout simulation report.pdf>)
+        <!-- 待补: (docs-4) 2026.01.xx 锁相环后仿报告 CP-PLL post-layout simulation report.pdf (PDF 未发布) -->
 
 
 
@@ -188,7 +188,7 @@
         - [18. How to Create a Supply Source with White Noise](<AnalogIC/Virtuoso Tutorials - 18. How to Create a Supply Source with White Noise.md>)
         - [19. Using Auto Routing to Boost Your Layout Design](<AnalogIC/Virtuoso Tutorials - 19. Using Auto Routing to Boost Your Layout Design.md>)
         - [20. How to Create Bus Wires in Schematic and Symbol Editor](<AnalogIC/Virtuoso Tutorials - 20. How to Create Bus Wires in Schematic and Symbol Editor.md>)
-        - [21. More on Verilog-A Modeling in Cadence Virtuoso](<>)
+        <!-- 待补: [21. More on Verilog-A Modeling in Cadence Virtuoso](<>) -->
 
     - Use Virtuoso Efficiently
         - [0. How to Use Cadence Efficiently](<AnalogIC/Use Virtuoso Efficiently - 0. How to Use Cadence Virtuoso Efficiently.md>)<!-- 这一篇不发在知乎或公众号上, 而是拆分为多篇文章来发 (相当于汇总) -->
@@ -232,7 +232,7 @@
         - [Analog and Digital Split-Tuned VCO and PLL](<AnalogIC/Analog and Digital Split-Tuned VCO and PLL.md>)
         - [Phase Noise Modeling and Prediction of CP-PLL](<AnalogIC/Phase Noise Modeling and Prediction of CP-PLL.md>)
 
-    - AMS IC Blogs (2025, 41 items)
+    - AMS IC Blogs (2025, 42 items)
         - [Overview and Comparison of VCO Architectures for PLL](<AnalogIC/Overview and Comparison of VCO Architectures for PLL.md>)
         - [Advanced PLL Architecture - Sub-Sampling PLL (SS-PLL)](<AnalogIC/Advanced PLL Architecture - Sub-Sampling PLL (SS-PLL).md>)
         - [Phase Noise Calculation Methods Comparison - Zero-Crossing and Power-Spectrum](<AnalogIC/Phase Noise Calculation Methods Comparison - Zero-Crossing and Power-Spectrum.md>)
@@ -365,7 +365,7 @@
     - Electronic Blogs (2024, 4 items)
         - [LTspice](Electronics/LTspice.md)
         - [嘉立创免费下单教程](Electronics/嘉立创免费下单教程.md)
-        - [手把手教你用 PWM 实现呼吸灯(标准库)](Electronics/手把手教你用PWM实现呼吸灯(标准库).md)<!--  -->
+        - [手把手教你用 PWM 实现呼吸灯(标准库)](<Electronics/手把手教你用PWM实现呼吸灯(标准库).md>)<!--  -->
         - [新版 Keil MDK 中无 Compiler_V5](Blogs/FixProblem/新版keil_MDK中无compiler_v5的解决方案.md)
 
     - [**[Pinned] How to Use Cadence Efficiently**](<AnalogIC/Use Virtuoso Efficiently - 0. How to Use Cadence Virtuoso Efficiently.md>)

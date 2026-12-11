@@ -16,7 +16,7 @@ C 语言的标准 I/O 函数，基本都在文件`stdio.h`中。并且，凡是�
 
 ### `printf()`
 
-`printf()` 函数的基本用法在 [C Notes(1): Before Starting](Blogs/C/CNotes(1)-BeforeStarting.md) 已经讲过，更详细用法及其底层原理，我们会单独列一篇来介绍，这里略过。
+`printf()` 函数的基本用法在 [C Notes(1): Before Starting](<Notes/C/CNotes(1)-BeforeStarting.md>) 已经讲过，更详细用法及其底层原理，我们会单独列一篇来介绍，这里略过。
 
 ### `scanf()`
 

@@ -16,7 +16,7 @@ Initially published by YiDingg at 12:45 on 2024-08-17 in Lincang.
 - 重点：ODE，二维曲线拟合，最优化
 - 时间：2024 年 1 月（集训）
 - 目前进度：已全部完成。
-- 详见：[MM (1.4): CUMCM 2022-A](Notes/MathematicalModeling/MM(1.4)-CUMCM2022A.md)
+- 详见：[MM (1.4): CUMCM 2022-A](<Notes/MathematicalModeling/MM(1.4)-CUMCM2022A.md>)
 
 
 <!-- ### ode 求解器的函数句柄
@@ -66,7 +66,7 @@ $$
 - 时间：2023年11月（自研）
 - 重做时间：2024年7月（自研）
 - 目前进度：完成问题一、二，问题三完成 80%。需要构建数值积分函数，重新优化问题三的参数，然后完成问题四；网格和模拟退火改为进度条。
-- 详见：[MM(1.1): CUMCM 2020-A](Notes/MathematicalModeling/MM(1.1)-CUMCM2020A.md)
+- 详见：[MM(1.1): CUMCM 2020-A](<Notes/MathematicalModeling/MM(1.1)-CUMCM2020A.md>)
 
 
 ## CUMCM 2023-A 
@@ -74,7 +74,7 @@ $$
 - 重点：坐标系转换，逻辑矩阵与逻辑索引，投影计算，平面离散
 - 时间：2024年8月（集训）
 - 目前进度：问题一完成 70%。需要完成问题一塔阴影的收尾，并修改镜阴影干涉的计算原理（改为仅离散 $A$，确定 $B$ 的阴影面和 $A$ 的反射遮挡面后，计算重合情况），最后整理自定义离散函数 `MyDiscrete()`。
-- 详见：[MM(1.2): CUMCM 2023-A](Notes/MathematicalModeling/MM(1.2)-CUMCM2023A.md)
+- 详见：[MM(1.2): CUMCM 2023-A](<Notes/MathematicalModeling/MM(1.2)-CUMCM2023A.md>)
 
 ## CUMCM 2023-B
 
@@ -82,7 +82,7 @@ $$
 - 重点：迭代，二维三维曲线拟合，最优化
 - 时间：2024年8月（集训）
 - 目前进度：问题一二三已完成，问题四勉强算完成，需要进一步处理已知 bug。
-- 详见：[MM(1.3): CUMCM 2023-B](Notes/MathematicalModeling/MM(1.3)-CUMCM2023B.md)
+- 详见：[MM(1.3): CUMCM 2023-B](<Notes/MathematicalModeling/MM(1.3)-CUMCM2023B.md>)
 
 
 

@@ -429,7 +429,7 @@ DRC 和 LVS 均全部通过了：
 
 
 
-一开始我们用的是 CLIBREVIEW 格式，但是生成 calibre view 时等了整整两个小时不见生成完毕，果断放弃，改用生成 spice netlist 的方法 (生成 spice netlist 还有一个优势是无需担心 calibre.cellmap 时参数出错)。具体操作详见这篇文章 [Virtuoso Tutorials - 15. Several Methods for PEX (Parasitic Extraction) and Post-Simulation](<AnalogIC/Virtuoso Tutorials - 15. Several Methods for PEX (Parasitic Extraction) and Post-Simulation.md>)，这里直接给出 PEX 和后仿结果。
+一开始我们用的是 CLIBREVIEW 格式，但是生成 calibre view 时等了整整两个小时不见生成完毕，果断放弃，改用生成 spice netlist 的方法 (生成 spice netlist 还有一个优势是无需担心 calibre.cellmap 时参数出错)。具体操作详见这篇文章 [Virtuoso Tutorials - 15. Several Methods for PEX (Parasitic Extraction) and Post-Simulation](<AnalogIC/Virtuoso Tutorials - 15. Several Methods for PEX and How to Speed Up Your Post-Simulation.md>)，这里直接给出 PEX 和后仿结果。
 
 
 设置 **Transistor Level** (不导入 x-cells 文件) 和 R + C + CC, 导出 DSPF 格式网表并进行后仿，结果如下：
@@ -510,7 +510,7 @@ DRC/LVS 均全部通过：
 <div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2025-09-21-16-14-53_202509_tsmcN65_LDO__basic_in-1d8-to-2d5_out-1d2__layout.png"/></div>
 
 
-**上面几张图可以看出，无论是 RVE 还是后仿, 不同格式 (同为 Transistor Level) 之间的结果基本没有差异，但是 Gate Level 和 Transistor Level 之间差异较大。** 哪一种更准确呢？这个问题其实没有绝对的答案，我们在文章 [Virtuoso Tutorials - 15. Several Methods for PEX (Parasitic Extraction) and Post-Simulation](<AnalogIC/Virtuoso Tutorials - 15. Several Methods for PEX (Parasitic Extraction) and Post-Simulation.md>) 的 **6. Gate or Transistor Level?** 一节进行了具体的讨论，这里就不再赘述。
+**上面几张图可以看出，无论是 RVE 还是后仿, 不同格式 (同为 Transistor Level) 之间的结果基本没有差异，但是 Gate Level 和 Transistor Level 之间差异较大。** 哪一种更准确呢？这个问题其实没有绝对的答案，我们在文章 [Virtuoso Tutorials - 15. Several Methods for PEX (Parasitic Extraction) and Post-Simulation](<AnalogIC/Virtuoso Tutorials - 15. Several Methods for PEX and How to Speed Up Your Post-Simulation.md>) 的 **6. Gate or Transistor Level?** 一节进行了具体的讨论，这里就不再赘述。
 
 <!-- 我们认为是 Transistor Level. 从提取的角度来讲，它的精度更高/提取更细致，从后仿的角度来看，它的结果更接近已充分验证过的前仿 (是我们想要的)。 -->
 

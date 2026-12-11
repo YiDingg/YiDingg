@@ -750,7 +750,7 @@ endmodule
 
 ### 9.4 other techniques
 
-详见文章 [Large Resistor Implementation Techniques for Low-Power Analog IC Designs](<AnalogICDesigns/Large Resistor Implementation Techniques for Low-Power Analog IC Designs.md>)
+详见文章 [Large Resistor Implementation Techniques for Low-Power Analog IC Designs](<AnalogIC/Large Resistor Implementation Techniques for Low-Power Analog IC Designs.md>)
 
 ## To be continued...
 

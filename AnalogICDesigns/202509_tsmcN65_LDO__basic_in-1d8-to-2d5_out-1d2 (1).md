@@ -141,7 +141,7 @@ $$
 
 ## 2. Design of Op Amp
 
-设计和前仿见这篇文章 [202509_tsmcN65_OpAmp__nulling-Miller](<AnalogICDesigns/202509_tsmcN65_OpAmp__nulling-Miller.md>)，版图与后仿见这篇文章 [202509_tsmcN65_OpAmp__nulling-Miller__layout](<AnalogICDesigns/202509_tsmcN65_OpAmp__nulling-Miller__layout.md>)。
+设计和前仿见这篇文章 [202509_tsmcN65_OpAmp__nulling-Miller](<AnalogICDesigns/202509_tsmcN65_OpAmp__nulling-Miller.md>)，版图与后仿见这篇文章 [202509_tsmcN65_OpAmp__nulling-Miller__layout](AnalogICDesigns/202509_tsmcN65_OpAmp__nulling-Miller.md)。
 
 
 

@@ -94,7 +94,7 @@ $$
 
 ## Test Results
 
-部分测试数据在 [*Analog Circuits Handbook*](Books/Analog%20Circuits%20Manual) 中的 "General Voltage Controlled Voltage Source (up to 5 A)" 一节，也可以到知乎 [here](https://zhuanlan.zhihu.com/p/19723936453) 查看测试结果。为了方便查看，我们仍在这里给出相关测试结果：
+部分测试数据在 [*Analog Circuits Handbook*](<Books/Analog Circuits Handbook.md>) 中的 "General Voltage Controlled Voltage Source (up to 5 A)" 一节，也可以到知乎 [here](https://zhuanlan.zhihu.com/p/19723936453) 查看测试结果。为了方便查看，我们仍在这里给出相关测试结果：
 
 
 下面对此电路进行一些常规测试，包括 output characteristics、output response、transient response 等。

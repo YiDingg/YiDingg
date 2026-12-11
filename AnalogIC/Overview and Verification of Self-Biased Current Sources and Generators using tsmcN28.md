@@ -394,4 +394,4 @@ A 结构同理。beta-multiplier 的支路电流在 M4/M1 上，iout 也必须�
 - [9] I.-F. Lin, Y.-C. Tsai, H.-L. Lin, and Y.-T. Liao, “An 18-nW CMOS Current and Voltage Reference Circuit With Low Line Sensitivity and Wide Temperature Range,” *IEEE Solid-State Circuits Letters*, vol. 7, pp. 179–182, 2024, doi: 10.1109/LSSC.2024.3407583.
 - [10] B. Razavi, *Design of Analog CMOS Integrated Circuits*, 2nd ed. New York, NY, USA: McGraw-Hill, 2017, ch. 12.
 
-早前那篇 [Reference Current Generation Methods](<Reference Current Generation Methods.md>) 里整理了 beta-multiplier 的平方律推导和电源灵敏度表达式，本文的 A 架构就是那套结构的 T28 尺寸优化版，两篇可以对照着看。
+早前那篇 [Reference Current Generation Methods](<AnalogIC/Reference Current Generation Methods.md>) 里整理了 beta-multiplier 的平方律推导和电源灵敏度表达式，本文的 A 架构就是那套结构的 T28 尺寸优化版，两篇可以对照着看。

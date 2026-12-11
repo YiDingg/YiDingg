@@ -17,7 +17,7 @@ We do not promise that the links below are completely safe and secure. Please ac
 
 ## Markdown
 
-Go to [ATandR(1): Markdown](Blogs/ATandR/ATandR(1)-Markdown.md) for more details.
+Go to [ATandR(1): Markdown](<Blogs/ATandR/ATandR(1)-Markdown.md>) for more details.
 
 Edit markdown in VSCode and use the following extensions:
 - Markdown All in One: and the main extension.
@@ -32,7 +32,7 @@ Optional:
 
 ## Programming
 
-Go to [ATandR(2): Programming](Blogs/ATandR/ATandR(2)-Programming.md) for more details.
+Go to [ATandR(2): Programming](<Blogs/ATandR/ATandR(2)-Programming.md>) for more details.
 
 
 

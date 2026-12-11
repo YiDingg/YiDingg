@@ -652,7 +652,7 @@ RVCO2 v1 (M2 = 3) 仿真结果如下：
  | Simulation Results | <div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2025-10-27-10-40-04_202510_onc18_CPPLL_ultra_low_lower (2) VCO Iteration and Layout.png"/></div>    <div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2025-10-27-10-43-32_202510_onc18_CPPLL_ultra_low_lower (2) VCO Iteration and Layout.png"/></div> | <div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2025-10-27-10-32-04_202510_onc18_CPPLL_ultra_low_lower (2) VCO Iteration and Layout.png"/></div>    <div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2025-10-27-10-37-32_202510_onc18_CPPLL_ultra_low_lower (2) VCO Iteration and Layout.png"/></div> | <div class="center"><img src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2025-10-27-11-07-58_202510_onc18_CPPLL_ultra_low_lower (2) VCO Iteration and Layout.png"/></div> |
 </div>
 
-上表的结果是用默认的 `Simulation Performance Mode = Spectre` 所得，我们也在 [这篇文章](<AnalogIC/Virtuoso Tutorials - 15. Several Methods for PEX (Parasitic Extraction) and Post-Simulation.md>) 中对比了 APS/X/FX 等高性能模式的仿真结果，结论是 Spectre X + CX 是综合性能和速度的最佳选择。后面也可能用 Spectre X + CX 以提高速度，到时我们会单独强调，否则均采用默认 Spectre.
+上表的结果是用默认的 `Simulation Performance Mode = Spectre` 所得，我们也在 [这篇文章](<AnalogIC/Virtuoso Tutorials - 15. Several Methods for PEX and How to Speed Up Your Post-Simulation.md>) 中对比了 APS/X/FX 等高性能模式的仿真结果，结论是 Spectre X + CX 是综合性能和速度的最佳选择。后面也可能用 Spectre X + CX 以提高速度，到时我们会单独强调，否则均采用默认 Spectre.
 
 **除功耗上升到 300.9n (294.7n ~ 321.4n) @ VDD = 1.25 外，其它性能均没有明显变化。** 但这个功耗还是有点高，毕竟我们将 VCO 输出接到 FD 之后功耗还会再上升一个台阶 (需要给寄生电容充放电)，所以还是再尝试一下 RVCO1 的版图和后仿，对比一下
 

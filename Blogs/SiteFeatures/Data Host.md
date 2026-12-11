@@ -97,7 +97,7 @@ For image hosts, we have tested lots of image hosts or platforms where you can u
 |Hellohao|Free or ¥198, manually| practical and various functions, such as automatic compression |
 </div>
 
-Go to [GitHub Test](Blogs\SiteFeatures\DataHost?id=github-test) and [Free Image Host Test](Blogs\SiteFeatures\DataHost?id=free-image-host-test) for details.
+Go to [GitHub Test](Blogs/SiteFeatures/Data%20Host.md?id=github-test) and [Free Image Host Test](Blogs/SiteFeatures/Data%20Host.md?id=free-image-host-test) for details.
 
 ## Contrast
 

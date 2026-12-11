@@ -5,4 +5,4 @@
   - [Git](Blogs/Git/Git教程、命令速查、提交规范.md)
   - [Fix Problem](Blogs/FixProblem/VScode-Latex中反向搜索失灵的解决方案.md)
 - Projects
-  - [MuMeStar (Mutiple Menu Star for OLED)](Projects/MuMeStar%20(Mutiple%20Menu%20Star%20for%20OLED)%20详解.md)
+  - [MuMeStar (Mutiple Menu Star for OLED)](Projects/MuMeStar.md)

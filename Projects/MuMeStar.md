@@ -326,7 +326,7 @@ KEY_Parent_return()
 
 项目的建立和完善参考了多方资料，感谢他们的开源分享，并附在此处以供查阅。
 
-- [《树状菜单实现》](hhttps://blog.csdn.net/qq_21154037/article/details/103149513) 
+- [《树状菜单实现》](https://blog.csdn.net/qq_21154037/article/details/103149513) 
 - [【开源单片机多级菜单+OLED动画原理讲解】](https://www.bilibili.com/video/BV1Y94y1g7mu)
 - [GitHub: MultMenu](https://github.com/JFeng-Z/MultMenu) 
 - [Gitee: 函数指针多级菜单](https://gitee.com/AdamLoong/Embedded_Menu_Simple) 

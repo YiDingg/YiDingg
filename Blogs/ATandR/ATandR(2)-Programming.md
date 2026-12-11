@@ -72,7 +72,7 @@ You can learn data structure and algorithm from the following resources.
 
 ## Code to Flowchart
 
-Use some tools to convert your code into flowcharts like below. This can be very helpful sometimes. Refer to [ATandR(3): FlowChart](Blogs/ATandR/ATandR(3)-FlowChart.md) for more details.
+Use some tools to convert your code into flowcharts like below. This can be very helpful sometimes. Refer to [ATandR(3): FlowChart](<Blogs/ATandR/ATandR(3)-Drawing.md>) for more details.
 
 <!-- add photo here -->
 

@@ -113,7 +113,7 @@ Then, we can start the measurement:
 
 ## Design Notes
 
-初始参考电路如图所示，其用法详见文章 [*Op Amp Measurement Methods*](<./assets/Electronics/Op Amp Measurement Methods.md>)，现在我们来一步步实现电路图中的各项要求。
+初始参考电路如图所示，其用法详见文章 [*Op Amp Measurement Methods*](<Electronics/Op Amp Measurement Methods.md>)，现在我们来一步步实现电路图中的各项要求。
 <div class="center"><img width=400px src="https://imagebank-0.oss-cn-beijing.aliyuncs.com/VS-PicGo/2025-02-12-22-25-46_Basic Op Amp Measurement Board.png"/></div>
 
 
@@ -341,4 +341,4 @@ $$
 
 ## New Version (v2)
 
-在经过 NE5532P 运放的测量实验后 ([Op Amp Measurement of NE5532P](<./assets/Electronics/Op Amp Measurement of NE5532P.md>))，我们对板子的设计进行了一些优化，同时更正了原设计存在的错误，详见 [Basic Op Amp Measurement Board V2](<./assets/ElectronicDesigns/Basic Op Amp Measurement Board v2.md>)。
+在经过 NE5532P 运放的测量实验后 ([Op Amp Measurement of NE5532P](<Electronics/Op Amp Measurement of NE5532P.md>))，我们对板子的设计进行了一些优化，同时更正了原设计存在的错误，详见 [Basic Op Amp Measurement Board V2](<ElectronicDesigns/Basic Op Amp Measurement Board v2.md>)。

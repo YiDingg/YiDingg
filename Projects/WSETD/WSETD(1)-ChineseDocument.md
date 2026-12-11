@@ -25,7 +25,7 @@ Window、Linux和Mac系统中的大小写敏感不同，Linux 系统是大小写
 
 又例如，标题为`Writing Standards of Easy-read Technical Document`的文档，应省略
 
-（7）特别地，当文档内容过多时，应作为一个系列，分为多篇进行撰写。文件应采用`SeriesName(num)-Title`的命名方式，并增加本系列大纲（Outline），大纲结构详见 [其它-系列大纲](Projects\WSETD\WSETD(1)-ChineseDocument.md?id=系列大纲)
+（7）特别地，当文档内容过多时，应作为一个系列，分为多篇进行撰写。文件应采用`SeriesName(num)-Title`的命名方式，并增加本系列大纲（Outline），大纲结构详见 [其它-系列大纲](<Projects/WSETD/WSETD(1)-ChineseDocument.md?id=系列大纲>)
 
 例如：将标题“易读性技术文档写作规范”翻译为*Writing Standards of Easy-read Technical Document*，并取 WSETD 为英文标题的缩写，最终得到：
 
