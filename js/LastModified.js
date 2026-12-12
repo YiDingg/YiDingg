@@ -393,7 +393,7 @@ window.__LAST_MODIFIED__ = {
   "Projects/WSETD/OutlineOfWSETD.md": "2026-12-12",
   "Projects/WSETD/WSETD(1)-ChineseDocument.md": "2026-12-12",
   "Projects/WSETD/WSETD(2)-EnglishDocument.md": "2024-07-04",
-  "README.md": "2026-12-11",
+  "README.md": "2026-12-12",
   "Test copy.md": "2025-03-01",
   "Test.md": "2024-11-04",
   "Test_Test_Test.md": "2025-09-15",

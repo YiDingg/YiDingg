@@ -1023,6 +1023,19 @@ body.is-404 div:has(#busuanzi_container_site_pv) {
     display: none !important;
 }
 
+/* 404 双语: 英文为主, 中文为次级说明行 */
+body.is-404 .lang-zh {
+    display: block;
+    margin-top: 2px;
+    color: #6b7280;
+    font-size: 0.875em;
+    line-height: 1.6;
+}
+
+body.is-404 .markdown-section blockquote p {
+    margin: 0;
+}
+
 /* ---------- 2C: 键盘焦点 ---------- */
 :focus-visible {
     outline: 2px solid #3f51b5;
