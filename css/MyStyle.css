@@ -7,6 +7,7 @@ Font: [0,400], [401,600], [600,1200], [1200,infty]
 */
 
 :root {
+    --sidebar-width: 280px;
     --fontsize-main: 1rem; /* -0.05rem */
     --fontsize-h1: 1.6rem; /* -0.15rem */
     --fontsize-h2: 1.4rem; /* -0.1rem */
@@ -18,7 +19,6 @@ Font: [0,400], [401,600], [600,1200], [1200,infty]
 
     --mobile-width: 768px;
 
-    --themecolor: #474f13;
     --color-text: #303030;
     --color-background: rgb(245, 245, 245);
     --color--markdownsection: rgb(250, 250, 250);
@@ -53,7 +53,7 @@ body {
     top: 0;
     right: 0;
     bottom: 0;
-    left: 300px;
+    left: calc(var(--sidebar-width) + 20px);
     transition: left 250ms ease;
 }
 /* h1,h2,h3标题样式 */
@@ -517,83 +517,6 @@ code .token {
 /*                                             */
 /* ------------- 自定义code风格 --------------- */
 
-/* ------- 自定义Mac风代码块（浅色模式） -------- */
-/*                                             */
-:root {
-    --color-codeblock: #f9f9f9;
-}
-.markdown-section pre {
-    /* 代码块样式 */
-    line-height: 1.1rem;
-    background-color: var(--color-codeblock);
-    border-radius: 5px;
-    box-shadow: 0 5px 6px 0px rgb(0 0 0 / 40%);
-    padding-top: 30px;
-    padding-bottom: 7px;
-    font-family: monospace, "PingFang SC", "Microsoft YaHei";
-}
-.markdown-section pre code {
-    /* 防止与inline code样式冲突 */
-    padding: 0;
-    border: none;
-    background-color: var(--color-codeblock);
-}
-.markdown-section pre::before {
-    /* 设置三个圈圈 */
-    background: #fc625d;
-    border-radius: 50%;
-    box-shadow: 20px 0 #fdbc40, 40px 0 #35cd4b;
-    content: " ";
-    height: 10px;
-    left: 10px;
-    margin-top: -20px;
-    position: absolute;
-    width: 10px;
-}
-/* 滑动条样式修改 */
-/* pre为纵向滑动条 */
-.markdown-section pre::-webkit-scrollbar {
-    width: 7px;
-    /*     margin-top: 20px; */
-    /* Width of the scrollbar */
-}
-.markdown-section pre::-webkit-scrollbar-track {
-    background: #dedede;
-    /* Color of the track */
-}
-.markdown-section pre::-webkit-scrollbar-thumb {
-    background: #8a8a8a;
-    /* Color of the scrollbar thumb */
-    border-radius: 5px;
-    /* Rounded corners for the thumb */
-}
-.markdown-section pre::-webkit-scrollbar-thumb:hover {
-    background: #4c4c4c;
-    /* Color of the scrollbar thumb on hover */
-}
-/* code为横向滑动条 */
-.markdown-section pre > code::-webkit-scrollbar {
-    height: 4px;
-    /*     margin-top: 20px; */
-    /* Width of the scrollbar */
-}
-.markdown-section pre > code::-webkit-scrollbar-track {
-    background: #dedede;
-    /* Color of the track */
-}
-.markdown-section pre > code::-webkit-scrollbar-thumb {
-    background: #8a8a8a;
-    /* Color of the scrollbar thumb */
-    border-radius: 5px;
-    /* Rounded corners for the thumb */
-}
-.markdown-section pre > code::-webkit-scrollbar-thumb:hover {
-    background: #4c4c4c;
-    /* Color of the scrollbar thumb on hover */
-}
-/*                                             */
-/* ------- 自定义Mac风代码块（浅色模式）  ------ */
-
 /* ------- 自定义Mac风代码块（深色模式） -------- */
 /*                                             */
 :root {
@@ -963,3 +886,162 @@ code.lang-html .token.property {
 }
 /*                                             */
 /* --------------- 不同屏幕适配 --------------- */
+
+/* ============================================================
+   2A / 2C 覆盖层 (原 css/Theme.css, 2026-12-12 合并)
+   字号、行高、行宽、侧栏与 TOC 字号、404 清理、焦点、搜索框
+   ============================================================ */
+
+/* ---------- 正文 ---------- */
+.markdown-section {
+    font-size: 16px;
+    max-width: 870px;
+}
+
+.markdown-section p {
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 0.9em 0;
+    word-spacing: 0.02em;
+}
+
+.markdown-section li,
+.markdown-section dd,
+.markdown-section dt {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.markdown-section blockquote p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+/* ---------- 标题 ---------- */
+.markdown-section h1 {
+    font-size: 30px;
+    line-height: 1.3;
+    margin: 0 0 1rem 0;
+}
+
+.markdown-section h2 {
+    font-size: 24px;
+    line-height: 1.4;
+    margin: 1.7rem 0 0.9rem 0;
+}
+
+.markdown-section h3 {
+    font-size: 19px;
+    line-height: 1.45;
+    margin: 1.4rem 0 0.5rem 0;
+}
+
+.markdown-section h4 {
+    font-size: 16.5px;
+    line-height: 1.5;
+    margin: 1rem 0 0.3rem 0;
+}
+
+.markdown-section h5,
+.markdown-section h6 {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* ---------- 表格与代码 ---------- */
+.markdown-section table {
+    font-size: 14px;
+}
+
+.markdown-section th,
+.markdown-section td {
+    line-height: 1.6;
+}
+
+.markdown-section pre > code {
+    font-size: 13px !important;
+    line-height: 1.6;
+}
+
+/* ---------- 左侧栏 ---------- */
+.sidebar ul li a {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    white-space: normal;
+    text-overflow: clip;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.sidebar ul > li.folder.level-1 p {
+    font-size: 15px;
+}
+
+.sidebar ul li.folder.level-2 p {
+    font-size: 14px;
+}
+
+.sidebar p,
+.sidebar a {
+    line-height: 1.7;
+}
+
+/* ---------- 右侧目录 ---------- */
+.page_toc p.title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #6b7280;
+    text-shadow: none;
+    margin: 16px 0 8px 9px;
+    padding-bottom: 0;
+}
+
+.page_toc ul {
+    font-size: 13.5px;
+    line-height: 1.55;
+}
+
+/* ---------- 目录条与正文同宽 ---------- */
+.content > .nav {
+    max-width: 870px;
+}
+
+/* 768 px 及以下正文为全宽, 目录条同步全宽 */
+@media screen and (max-width: 768px) {
+    .content > .nav {
+        max-width: none;
+    }
+}
+
+/* ---------- 2C: 404 页面清理 ---------- */
+body.is-404 .giscus,
+body.is-404 .markdown-section > div[style*="margin-bottom: 10px"],
+body.is-404 .markdown-section div[align="right"],
+body.is-404 div:has(#busuanzi_container_site_pv) {
+    display: none !important;
+}
+
+/* ---------- 2C: 键盘焦点 ---------- */
+:focus-visible {
+    outline: 2px solid #3f51b5;
+    outline-offset: 2px;
+}
+
+.sidebar-toggle:focus-visible,
+.toc-toggle:focus-visible {
+    outline-offset: 3px;
+}
+
+/* ---------- 2C: 搜索框 ---------- */
+body .search input {
+    padding: 8px 10px 8px 32px;
+    border: 1px solid #e3e6ea;
+    border-radius: 6px;
+    background: #fff
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5'/%3E%3C/svg%3E")
+        no-repeat 10px center / 14px 14px;
+    font-size: 14px;
+}
+

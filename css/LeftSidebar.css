@@ -9,7 +9,7 @@
     bottom: 0;
     left: 0;
     transition: transform 250ms ease-out;
-    width: 280px;
+    width: var(--sidebar-width);
     z-index: 20;
 }
 .sidebar > h1 {
@@ -103,7 +103,7 @@ body.sticky .sidebar-toggle {
 
 /* sidebar小屏适配 */
 body.close .sidebar {
-    transform: translateX(-300px);
+    transform: translateX(calc(-1 * var(--sidebar-width) - 20px));
 }
 body.close .sidebar-toggle {
     width: auto;
@@ -151,7 +151,7 @@ body.close .content {
         overflow-x: hidden;
     }
     .sidebar {
-        left: -300px;
+        left: calc(-1 * var(--sidebar-width) - 20px);
         transition: transform 250ms ease-out;
     }
     .content {
@@ -169,15 +169,12 @@ body.close .content {
         width: auto;
     }
     body.close .sidebar {
-        transform: translateX(300px);
+        transform: translateX(calc(var(--sidebar-width) + 20px));
     }
     body.close .sidebar-toggle {
         background-color: rgba(255, 255, 255, 0.8);
         transition: 1s background-color;
         width: 284px;
-    }
-    body.close .content {
-        transform: translateX(300px);
     }
     body.close .app-nav,
     body.close .github-corner {
