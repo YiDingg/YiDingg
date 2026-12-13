@@ -37,13 +37,50 @@ My Technology Stack:
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C603%20hrs%2051%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C603%20hrs%2054%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-39%20hrs%2057%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-999-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.96%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.00%20million%20lines%20of%20code-blue?style=flat)
+
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                204 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.14 % 
+🌆 Daytime                665 commits         ███████░░░░░░░░░░░░░░░░░░   29.79 % 
+🌃 Evening                674 commits         ████████░░░░░░░░░░░░░░░░░   30.20 % 
+🌙 Night                  689 commits         ████████░░░░░░░░░░░░░░░░░   30.87 % 
+```
+📅 **I'm Most Productive on Thursday** 
+
+```text
+Monday                   303 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
+Tuesday                  264 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.83 % 
+Wednesday                278 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.46 % 
+Thursday                 390 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
+Friday                   361 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.17 % 
+Saturday                 273 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
+Sunday                   363 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+Markdown                 3 hrs 42 mins       █████████████████████████   100.00 % 
+
+🐱‍💻 Projects: 
+GH.YiDingg               3 hrs 42 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
 
 **I Mostly Code in TeX** 
 
@@ -62,7 +99,7 @@ Verilog                  1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/YiDingg/YiDingg/main/assets/bar_graph.png)
 
 
- Last Updated on 2026.12.12 09:49 UTC
+ Last Updated on 2026.12.13 07:39 UTC
 <!--END_SECTION:waka-->
 
 
