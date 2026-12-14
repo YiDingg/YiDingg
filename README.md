@@ -37,7 +37,7 @@ My Technology Stack:
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C603%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C604%20hrs%2010%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-39%20hrs%2057%20mins-blue?style=flat)
 
@@ -48,21 +48,21 @@ My Technology Stack:
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                204 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.14 % 
-🌆 Daytime                665 commits         ███████░░░░░░░░░░░░░░░░░░   29.79 % 
-🌃 Evening                674 commits         ████████░░░░░░░░░░░░░░░░░   30.20 % 
-🌙 Night                  689 commits         ████████░░░░░░░░░░░░░░░░░   30.87 % 
+🌞 Morning                205 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
+🌆 Daytime                670 commits         ███████░░░░░░░░░░░░░░░░░░   29.94 % 
+🌃 Evening                674 commits         ████████░░░░░░░░░░░░░░░░░   30.12 % 
+🌙 Night                  689 commits         ████████░░░░░░░░░░░░░░░░░   30.79 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   303 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
-Tuesday                  264 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.83 % 
-Wednesday                278 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.46 % 
-Thursday                 390 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
-Friday                   361 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.17 % 
-Saturday                 273 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
-Sunday                   363 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
+Monday                   309 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.81 % 
+Tuesday                  264 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
+Wednesday                278 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
+Thursday                 390 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.43 % 
+Friday                   361 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
+Saturday                 273 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
+Sunday                   363 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
 ```
 
 
@@ -70,10 +70,10 @@ Sunday                   363 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 3 hrs 42 mins       █████████████████████████   100.00 % 
+Markdown                 3 hrs 33 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-GH.YiDingg               3 hrs 42 mins       █████████████████████████   100.00 % 
+GH.YiDingg               3 hrs 33 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -82,14 +82,14 @@ GH.YiDingg               3 hrs 42 mins       ███████████�
 No AI Coding Activity Tracked This Week
 ```
 
-**I Mostly Code in TeX** 
+**I Mostly Code in Python** 
 
 ```text
-TeX                      4 repos             ██████░░░░░░░░░░░░░░░░░░░   23.53 % 
-C                        4 repos             ██████░░░░░░░░░░░░░░░░░░░   23.53 % 
-Python                   3 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-MATLAB                   3 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-Verilog                  1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+Python                   4 repos             ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
+TeX                      4 repos             ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
+C                        4 repos             ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
+MATLAB                   3 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+Verilog                  1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
 ```
 
 
@@ -99,7 +99,7 @@ Verilog                  1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/YiDingg/YiDingg/main/assets/bar_graph.png)
 
 
- Last Updated on 2026.12.13 07:39 UTC
+ Last Updated on 2026.12.14 08:04 UTC
 <!--END_SECTION:waka-->
 
 
