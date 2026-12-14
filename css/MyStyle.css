@@ -7,7 +7,7 @@ Font: [0,400], [401,600], [600,1200], [1200,infty]
 */
 
 :root {
-    --sidebar-width: 280px;
+    --sidebar-width: 340px;
     --fontsize-main: 1rem; /* -0.05rem */
     --fontsize-h1: 1.6rem; /* -0.15rem */
     --fontsize-h2: 1.4rem; /* -0.1rem */
@@ -971,21 +971,21 @@ code.lang-html .token.property {
     overflow: hidden;
     white-space: normal;
     text-overflow: clip;
-    font-size: 14px;
-    line-height: 1.7;
+    font-size: 11px;
+    line-height: 1.35;
 }
 
 .sidebar ul > li.folder.level-1 p {
-    font-size: 15px;
+    font-size: 12px;
 }
 
 .sidebar ul li.folder.level-2 p {
-    font-size: 14px;
+    font-size: 11px;
 }
 
 .sidebar p,
 .sidebar a {
-    line-height: 1.7;
+    line-height: 1.35;
 }
 
 /* ---------- 右侧目录 ---------- */

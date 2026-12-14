@@ -212,8 +212,8 @@ body.close .content {
     content: "";
     display: block;
     position: absolute;
-    /* 一级箭头对齐首行文字墨迹中心 (像素实测 2026-12-12) */
-    top: 6.25px;
+    /* 一级箭头对齐首行文字墨迹中心 (12 px / 1.35 行高, 2026-12-14) */
+    top: 2.5px;
     left: -12px;
     height: 6px;
     width: 6px;
@@ -226,8 +226,8 @@ body.close .content {
     /* folder's arrow */
     border-right: 1px solid #505d6b;
     border-bottom: 1px solid #505d6b;
-    /* 二级行高 23.8px: (23.8px - 6px) / 2 = 8.9px */
-    top: 8.9px;
+    /* 二级行高 14.85px, 按墨迹实测 (2026-12-14) */
+    top: 4.9px;
 }
 .sidebar-nav ul:not(.app-sub-sidebar) > li.open::before {
     transform: rotate(45deg);
@@ -287,8 +287,8 @@ body.close .content {
 }
 
 .sidebar {
-    /* 调整sidebar宽度 */
-    max-width: 60%;
+    /* 调整sidebar宽度; 85% 只在窄屏生效 (340 px 需 viewport < 400 才会被截) */
+    max-width: 85%;
     padding: 15px;
     padding-right: 5px;
 }
