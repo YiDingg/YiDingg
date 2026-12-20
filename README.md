@@ -41,28 +41,28 @@ My Technology Stack:
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-40%20hrs%2035%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-935-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-938-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.06%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                205 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
-🌆 Daytime                722 commits         ███████░░░░░░░░░░░░░░░░░░   28.01 % 
-🌃 Evening                881 commits         █████████░░░░░░░░░░░░░░░░   34.17 % 
-🌙 Night                  770 commits         ███████░░░░░░░░░░░░░░░░░░   29.87 % 
+🌞 Morning                208 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
+🌆 Daytime                722 commits         ███████░░░░░░░░░░░░░░░░░░   27.92 % 
+🌃 Evening                881 commits         █████████░░░░░░░░░░░░░░░░   34.07 % 
+🌙 Night                  775 commits         ███████░░░░░░░░░░░░░░░░░░   29.97 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   486 commits         █████░░░░░░░░░░░░░░░░░░░░   18.85 % 
-Tuesday                  315 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
-Wednesday                348 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
-Thursday                 421 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.33 % 
-Friday                   365 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
-Saturday                 279 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
-Sunday                   364 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
+Monday                   491 commits         █████░░░░░░░░░░░░░░░░░░░░   18.99 % 
+Tuesday                  315 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
+Wednesday                348 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
+Thursday                 421 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.28 % 
+Friday                   365 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+Saturday                 279 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.79 % 
+Sunday                   367 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
 ```
 
 
@@ -70,22 +70,22 @@ Sunday                   364 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 1 hr 41 mins        ███████████████████░░░░░░   76.90 % 
-Other                    30 mins             ██████░░░░░░░░░░░░░░░░░░░   22.98 % 
-Image (svg)              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Markdown                 1 hr 25 mins        ██████████████████░░░░░░░   73.68 % 
+Other                    30 mins             ███████░░░░░░░░░░░░░░░░░░   26.18 % 
+Image (svg)              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 
 🐱‍💻 Projects: 
-GH.YiDingg               1 hr 41 mins        ███████████████████░░░░░░   77.02 % 
-paseo_test               21 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
-wireline                 9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
+GH.YiDingg               1 hr 25 mins        ██████████████████░░░░░░░   73.82 % 
+paseo_test               21 mins             █████░░░░░░░░░░░░░░░░░░░░   18.09 % 
+wireline                 9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.08 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 37 mins (28.17%)
+⏱ AI Coding Time: 37 mins (32.09%)
 
-✍️ 1 lines written by AI, 132 lines written by hand (0.75% AI-written)
+✍️ 1 lines written by AI, 123 lines written by hand (0.81% AI-written)
 
 🔤 173,123 Input Tokens, 55,986 Output Tokens
 
@@ -96,10 +96,10 @@ wireline                 9 mins              ██░░░░░░░░░�
 GPT                      1 lines             █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.75% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 0.81% of written lines came from AI
 📄 Detailed Prompter — average 639 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 99.67% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 99.34% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -119,7 +119,7 @@ Verilog                  1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/YiDingg/YiDingg/main/assets/bar_graph.png)
 
 
- Last Updated on 2026.12.19 21:32 UTC
+ Last Updated on 2026.12.20 21:49 UTC
 <!--END_SECTION:waka-->
 
 
