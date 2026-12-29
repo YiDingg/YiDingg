@@ -37,11 +37,11 @@ My Technology Stack:
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C609%20hrs%2053%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C610%20hrs%2027%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-57%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-57%20hrs%2059%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1054-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1071-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.63%20million%20lines%20of%20code-blue?style=flat)
 
@@ -70,39 +70,38 @@ Sunday                   460 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    12 hrs 18 mins      ███████████████████░░░░░░   74.20 % 
-Markdown                 4 hrs 11 mins       ██████░░░░░░░░░░░░░░░░░░░   25.28 % 
-Python                   3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
-TOML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+Other                    11 hrs 59 mins      ██████████████████░░░░░░░   73.18 % 
+Markdown                 4 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   26.51 % 
+TOML                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
 
 🐱‍💻 Projects: 
-main_workspace           11 hrs 29 mins      █████████████████░░░░░░░░   69.27 % 
-icassets                 1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 % 
-20261220-2154_VirtuosoSKI50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.11 % 
-20261221-0213_专题讨论报告正文-v149 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
-20261220-2200_个人Profile梳理36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
+main_workspace           12 hrs 21 mins      ███████████████████░░░░░░   75.45 % 
+icassets                 1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.96 % 
+20261221-0213_专题讨论报告正文-v149 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.07 % 
+GH.YiDingg               33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+20261220-2154_VirtuosoSKI25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 31 mins (99.57%)
+⏱ AI Coding Time: 15 hrs 48 mins (96.47%)
 
-✍️ 420 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 167 lines written by AI, 59 lines written by hand (73.89% AI-written)
 
-🔤 8,630,538 Input Tokens, 1,183,020 Output Tokens
+🔤 8,761,431 Input Tokens, 1,100,258 Output Tokens
 
-💵 $100.68 Estimated AI Cost This Week
+💵 $100.14 Estimated AI Cost This Week
 
-🧠 37 AI Sessions, 96 AI Prompts
+🧠 31 AI Sessions, 93 AI Prompts
 
-GPT                      420 lines           █████████████████████████   100.00 % 
+GPT                      177 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,073 characters per prompt
+🤖 AI-Driven — 73.89% of written lines came from AI
+📚 Verbose Prompter — average 1,780 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 71.6% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -122,7 +121,7 @@ Verilog                  1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/YiDingg/YiDingg/main/assets/bar_graph.png)
 
 
- Last Updated on 2026.12.27 22:33 UTC
+ Last Updated on 2026.12.29 02:01 UTC
 <!--END_SECTION:waka-->
 
 
