@@ -41,7 +41,7 @@ My Technology Stack:
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-57%20hrs%2059%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1138-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1100-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.79%20million%20lines%20of%20code-blue?style=flat)
 
@@ -70,37 +70,37 @@ Sunday                   588 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    6 hrs 8 mins        ████████████████░░░░░░░░░   62.90 % 
-Markdown                 3 hrs 36 mins       █████████░░░░░░░░░░░░░░░░   36.91 % 
-TOML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+Other                    5 hrs 45 mins       ███████████████░░░░░░░░░░   61.41 % 
+Markdown                 3 hrs 36 mins       ██████████░░░░░░░░░░░░░░░   38.39 % 
+TOML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
 
 🐱‍💻 Projects: 
-main_workspace           7 hrs 56 mins       ████████████████████░░░░░   81.33 % 
-Unknown Project          46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
-GH.YiDingg               36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
-20261220-2154_VirtuosoSKI25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
+main_workspace           7 hrs 33 mins       ████████████████████░░░░░   80.58 % 
+Unknown Project          46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
+GH.YiDingg               36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.57 % 
+20261220-2154_VirtuosoSKI25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
 20261220-2025_paseo-GPT用量0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 23 mins (86.02%)
+⏱ AI Coding Time: 8 hrs 1 min (85.46%)
 
 ✍️ 70 lines written by AI, 79 lines written by hand (46.98% AI-written)
 
-🔤 5,576,443 Input Tokens, 634,314 Output Tokens
+🔤 2,807,143 Input Tokens, 358,104 Output Tokens
 
-💵 $61.85 Estimated AI Cost This Week
+💵 $57.56 Estimated AI Cost This Week
 
-🧠 17 AI Sessions, 55 AI Prompts
+🧠 13 AI Sessions, 46 AI Prompts
 
 GPT                      80 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 ⚖️ Balanced with AI — 46.98% of written lines came from AI
-📄 Detailed Prompter — average 775 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📄 Detailed Prompter — average 734 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 86.84% of changed lines were hand-edited
 ```
 
@@ -121,7 +121,7 @@ Verilog                  1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/YiDingg/YiDingg/main/assets/bar_graph.png)
 
 
- Last Updated on 2026.12.31 23:48 UTC
+ Last Updated on 2027.01.01 23:56 UTC
 <!--END_SECTION:waka-->
 
 
