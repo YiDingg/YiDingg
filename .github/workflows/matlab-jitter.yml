@@ -1,0 +1,19 @@
+name: MATLAB jitter regression
+on:
+  push:
+    branches:
+      - fix/jitter-integral-weights-and-output
+permissions:
+  contents: read
+jobs:
+  jitter-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: matlab-actions/setup-matlab@v3
+      - uses: matlab-actions/run-command@v3
+        with:
+          command: "disp(version); addpath('tests'); test_matlab_jitter_integral"
