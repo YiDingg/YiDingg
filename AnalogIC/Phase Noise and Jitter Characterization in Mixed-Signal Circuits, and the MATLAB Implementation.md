@@ -902,36 +902,37 @@ annotation_fontsize = 11;
 
 %% 5. 计算 Weighted/unweighted integral jitter as a function of integration lower bound f_L (f_H = f_0/2)
     
-    f_axis = f;
-    re = cumtrapz(f_axis(end:-1:1), S_phi_n(end:-1:1));
-    RMS_Jintegral = sqrt(abs(re))/(2*pi*f_0);
+    f_axis = f;                       % PSD frequency axis (ascending)
+    f_L_axis = f_axis(end:-1:1);       % integration lower bound (descending)
+    re = -cumtrapz(f_L_axis, S_phi_n(end:-1:1));
+    RMS_Jintegral = sqrt(re)/(2*pi*f_0);
     RMS_Jintegral_mUI = RMS_Jintegral*f_0*1000;
-    [RMS_Jintegral_mUI_fit, ~] = fit(f_axis(end:-1:1), RMS_Jintegral_mUI, 'splineinterp'); % 插值拟合以得到给定频率处的值
+    [RMS_Jintegral_mUI_fit, ~] = fit(f_L_axis, RMS_Jintegral_mUI, 'splineinterp'); % 插值拟合以得到给定频率处的值
     
     tau = 1/f_0;
-    S_phi_n_weighted = S_phi_n .* 4.*sin(pi.*f_axis.*tau);
-    re = cumtrapz(f_axis(end:-1:1), S_phi_n_weighted(end:-1:1));
-    RMS_Jintegral_weighted = sqrt(abs(re))/(2*pi*f_0);
+    S_phi_n_weighted = S_phi_n .* (4 .* sin(pi .* f_axis .* tau).^2);
+    re = -cumtrapz(f_L_axis, S_phi_n_weighted(end:-1:1));
+    RMS_Jintegral_weighted = sqrt(re)/(2*pi*f_0);
     RMS_Jintegral_weighted_mUI = RMS_Jintegral_weighted*f_0*1000;
-    [RMS_Jintegral_weighted_mUI_fit, ~] = fit(f_axis(end:-1:1), RMS_Jintegral_weighted_mUI, 'splineinterp'); % 插值拟合以得到给定频率处的值
+    [RMS_Jintegral_weighted_mUI_fit, ~] = fit(f_L_axis, RMS_Jintegral_weighted_mUI, 'splineinterp'); % 插值拟合以得到给定频率处的值
     
     tau = 2/f_0;
-    S_phi_n_weighted2 = S_phi_n .* 4.*sin(pi.*f_axis.*tau);
-    re = cumtrapz(f_axis(end:-1:1), S_phi_n_weighted2(end:-1:1));
-    RMS_Jintegral_weighted2 = sqrt(abs(re))/(2*pi*f_0);
+    S_phi_n_weighted2 = S_phi_n .* (4 .* sin(pi .* f_axis .* tau).^2);
+    re = -cumtrapz(f_L_axis, S_phi_n_weighted2(end:-1:1));
+    RMS_Jintegral_weighted2 = sqrt(re)/(2*pi*f_0);
     RMS_Jintegral_weighted2_mUI = RMS_Jintegral_weighted2*f_0*1000;
-    [RMS_Jintegral_weighted2_mUI_fit, ~] = fit(f_axis(end:-1:1), RMS_Jintegral_weighted2_mUI, 'splineinterp'); % 插值拟合以得到给定频率处的值
+    [RMS_Jintegral_weighted2_mUI_fit, ~] = fit(f_L_axis, RMS_Jintegral_weighted2_mUI, 'splineinterp'); % 插值拟合以得到给定频率处的值
 
     tau = 4/f_0;
-    S_phi_n_weighted4 = S_phi_n .* 4.*sin(pi.*f_axis.*tau);
-    re = cumtrapz(f_axis(end:-1:1), S_phi_n_weighted4(end:-1:1));
-    RMS_Jintegral_weighted4 = sqrt(abs(re))/(2*pi*f_0);
+    S_phi_n_weighted4 = S_phi_n .* (4 .* sin(pi .* f_axis .* tau).^2);
+    re = -cumtrapz(f_L_axis, S_phi_n_weighted4(end:-1:1));
+    RMS_Jintegral_weighted4 = sqrt(re)/(2*pi*f_0);
     RMS_Jintegral_weighted4_mUI = RMS_Jintegral_weighted4*f_0*1000;
-    [RMS_Jintegral_weighted4_mUI_fit, ~] = fit(f_axis(end:-1:1), RMS_Jintegral_weighted4_mUI, 'splineinterp'); % 插值拟合以得到给定频率处的值
+    [RMS_Jintegral_weighted4_mUI_fit, ~] = fit(f_L_axis, RMS_Jintegral_weighted4_mUI, 'splineinterp'); % 插值拟合以得到给定频率处的值
     
     if flag_drawFigure
         ax = nexttile(plotSequence(4));
-        stc = MyPlot_ax(ax, f_axis(end:-1:1)', [RMS_Jintegral_weighted_mUI'; RMS_Jintegral_weighted2_mUI'; RMS_Jintegral_weighted4_mUI'; RMS_Jintegral_mUI']);
+        stc = MyPlot_ax(ax, f_L_axis', [RMS_Jintegral_weighted_mUI'; RMS_Jintegral_weighted2_mUI'; RMS_Jintegral_weighted4_mUI'; RMS_Jintegral_mUI']);
         stc.axes.XDir = 'reverse';
         stc.axes.XScale = 'log';
         stc.axes.Title.String = 'RMS Integral Jitter as a Function of Integration Lower Bound';
@@ -970,19 +971,20 @@ annotation_fontsize = 11;
 
     % 保存结果
     STC.stc4 = stc;
+    STC.dataProcessing.f_L_axis = f_L_axis; % pairs with all RMS integral jitter vectors
     STC.dataProcessing.RMS_Jintegral = RMS_Jintegral;
     STC.dataProcessing.RMS_Jintegral_mUI = RMS_Jintegral_mUI;
     STC.dataProcessing.RMS_Jintegral_mUI_fit = RMS_Jintegral_mUI_fit;
     STC.dataProcessing.S_phi_n_weighted = S_phi_n_weighted;
-    STC.dataProcessing.RMS_Jintegral_weighted = S_phi_n_weighted;
+    STC.dataProcessing.RMS_Jintegral_weighted = RMS_Jintegral_weighted;
     STC.dataProcessing.RMS_Jintegral_weighted_mUI = RMS_Jintegral_weighted_mUI;
     STC.dataProcessing.RMS_Jintegral_weighted_mUI_fit = RMS_Jintegral_weighted_mUI_fit;
     STC.dataProcessing.S_phi_n_weighted2 = S_phi_n_weighted2;
-    STC.dataProcessing.RMS_Jintegral_weighted2 = S_phi_n_weighted2;
+    STC.dataProcessing.RMS_Jintegral_weighted2 = RMS_Jintegral_weighted2;
     STC.dataProcessing.RMS_Jintegral_weighted2_mUI = RMS_Jintegral_weighted2_mUI;
     STC.dataProcessing.RMS_Jintegral_weighted2_mUI_fit = RMS_Jintegral_weighted2_mUI_fit;
     STC.dataProcessing.S_phi_n_weighted4 = S_phi_n_weighted4;
-    STC.dataProcessing.RMS_Jintegral_weighted4 = S_phi_n_weighted4;
+    STC.dataProcessing.RMS_Jintegral_weighted4 = RMS_Jintegral_weighted4;
     STC.dataProcessing.RMS_Jintegral_weighted4_mUI = RMS_Jintegral_weighted4_mUI;
     STC.dataProcessing.RMS_Jintegral_weighted4_mUI_fit = RMS_Jintegral_weighted4_mUI_fit;
 
@@ -1002,6 +1004,9 @@ end
 ```
 
 上述代码的运行示例及效果如下：
+
+> [!Note]
+> 对差分抖动，PSD 权重应为 $|1-e^{-j2\pi f\tau}|^2=4\sin^2(\pi f\tau)$。积分结果以秒 (s) 为单位，`*_mUI` 为 mUI；`f_L_axis` 与积分曲线一一对应（降序），`f_axis` 则与 PSD 一一对应（升序）。下图为 2025-11-12 的旧版运行截图，其中加权积分曲线尚未使用修正后的代码重新生成，不作为修正版数值结果。
 
 ``` matlab
 % Phase Noise and Jitter Analysis Example using the custom function MyAnalysis_PhaseNoise_v1_20251106.m
